@@ -1,0 +1,63 @@
+Markup by Attribute's settings can be found on the `WooCommerce` => `Settings` page, `Products` tab.
+
+![Image](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-7.png)
+
+### Currency in Option Drop-down
+Should Markup-by-Attribute add the currency symbol to the markup in the options drop-down box?
+* Add the currency symbol to the markup in the options drop-down box.
+* Do NOT add the currency symbol to the markup in the options drop-down box.
+
+The currency symbol may be viewed by some as cluttering the options drop-down box.  This setting gives the option to include it,
+```
+...
+Large
+X-Large (+$1.23)
+XX-Large (+$3.45)
+```
+Or not include it,
+```
+...
+Large
+X-Large (+1.23)
+XX-Large (+3.45)
+```
+
+### Description Behavior
+How should Markup-by-Attribute handle adding price markup information to the variation description?
+* Overwrite the variation description with price information.
+* Add pricing information to the end of the existing description.
+* Do not add pricing information to the description field.
+
+Assume the description of a variation with a markup contains the following text before the prices are set.
+```
+Aenean ultricies mi vitae est. Mauris placerat eleifend leo.
+```
+If `Overwrite` is chosen, the description would look something like the following after the prices are set.
+```
+<span id="mbainfo">Product price $39.95
+Add  $5.00 for Logo
+</span>
+```
+If `Add pricing information` is chosen, the description would look something like the following after the prices are set.
+```
+Aenean ultricies mi vitae est. Mauris placerat eleifend leo.
+<span id="mbainfo">Product price $39.95
+Add  $5.00 for Logo
+</span>
+```
+If `Do not add pricing information` is chosen, the description will remain untouched.
+```
+Aenean ultricies mi vitae est. Mauris placerat eleifend leo.
+```
+
+### Digits Below Decimal Point For Markups
+Number of digits that appear after the decimal point in markups. Valid values are 0 through 6.
+
+### Currency Symbol Before Markup
+What currency symbol should appear before the markup? Leave blank for none.
+
+### Currency Symbol After Markup
+What currency symbol should appear after the markup? Leave blank for none.
+
+### Variation Max
+Use Cautiously: WooCommerce limits the number of linked variations you can create at a time to 50 to prevent server overload. To create more, you can run 'Create variations from all attributes' again, but this creates variations out of order. If you will have more than 50 variations of a product AND the order in the admin console is important, then set this number higher.
