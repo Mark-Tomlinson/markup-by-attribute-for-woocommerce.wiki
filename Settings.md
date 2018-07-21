@@ -51,7 +51,7 @@ Aenean ultricies mi vitae est. Mauris placerat eleifend leo.
 ```
 
 ### Digits Below Decimal Point For Markups
-Number of digits that appear after the decimal point in markups. Valid values are 0 through 6. _(Default is 2)_
+Number of digits that appear after the decimal point in markups. Valid values are 0 through 6. _(Default: 2)_
 
 This option affects both the options drop-down box and the variation description. If, for instance, it is set to 3, the options drop-down will appear to the customer something like this,
 ```
@@ -67,10 +67,22 @@ Add  $5.432 for Logo
 ```
 
 ### Currency Symbol Before Markup
-What currency symbol should appear before the markup? Leave blank for none.
+What currency symbol should appear before the markup? Leave blank for none. _(Default: $)_
+
+Self-explanatory. If set to the Japanese Yen symbol, ¥, the customer will see the following,
+```
+Product price ¥1234
+Add  ¥1 for Logo
+```
 
 ### Currency Symbol After Markup
-What currency symbol should appear after the markup? Leave blank for none.
+What currency symbol should appear after the markup? Leave blank for none. _(Default: none)_
+
+Self-explanatory. If set to the Euro symbol, €, the customer will see the following,
+```
+Product price 34€
+Add  2€ for Logo
+```
 
 ### Variation Max
-Use Cautiously: WooCommerce limits the number of linked variations you can create at a time to 50 to prevent server overload. To create more, you can run 'Create variations from all attributes' again, but this creates variations out of order. If you will have more than 50 variations of a product AND the order in the admin console is important, then set this number higher.
+Use Cautiously: WooCommerce limits the number of linked variations you can create at a time to 50 to prevent server overload. To create more, you can run 'Create variations from all attributes' again, but this creates variations out of order. If you will have more than 50 variations of a product AND the order in the admin console is important, then set this number higher. _(Default: 50)_
