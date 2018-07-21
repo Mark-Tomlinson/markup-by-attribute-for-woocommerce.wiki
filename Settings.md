@@ -74,15 +74,16 @@ Self-explanatory. If set to the Japanese Yen symbol, ¥, the customer will see t
 Product price ¥1234
 Add  ¥1 for Logo
 ```
-
+Symbol before and symbol after are not mutually exclusive.
 ### Currency Symbol After Markup
 What currency symbol should appear after the markup? Leave blank for none. _(Default: none)_
 
 Self-explanatory. If set to the Euro symbol, €, the customer will see the following,
 ```
 Product price 34€
-Add  2€ for Logo
+Add 2€ for Logo
 ```
+Symbol before and symbol after are not mutually exclusive.
 
 ### Variation Max
 Use Cautiously: WooCommerce limits the number of linked variations you can create at a time to 50 to prevent server overload. To create more, you can run 'Create variations from all attributes' again, but this creates variations out of order. If you will have more than 50 variations of a product AND the order in the admin console is important, then set this number higher. _(Default: 50)_
