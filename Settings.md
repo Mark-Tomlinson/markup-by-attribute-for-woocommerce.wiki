@@ -5,7 +5,7 @@ Markup by Attribute's settings can be found on the `WooCommerce` => `Settings` p
 ### Currency in Option Drop-down
 Should Markup-by-Attribute add the currency symbol to the markup in the options drop-down box?
 * Add the currency symbol to the markup in the options drop-down box.
-* Do NOT add the currency symbol to the markup in the options drop-down box.
+* Do NOT add the currency symbol to the markup in the options drop-down box. _(Default)_
 
 The currency symbol may be viewed by some as cluttering the options drop-down box.  This setting gives the option to include it,
 ```
@@ -25,7 +25,7 @@ XX-Large (+3.45)
 ### Description Behavior
 How should Markup-by-Attribute handle adding price markup information to the variation description?
 * Overwrite the variation description with price information.
-* Add pricing information to the end of the existing description.
+* Add pricing information to the end of the existing description. _(Default)_
 * Do not add pricing information to the description field.
 
 Assume the description of a variation with a markup contains the following text before the prices are set.
@@ -52,6 +52,8 @@ Aenean ultricies mi vitae est. Mauris placerat eleifend leo.
 
 ### Digits Below Decimal Point For Markups
 Number of digits that appear after the decimal point in markups. Valid values are 0 through 6.
+
+This option affect
 
 ### Currency Symbol Before Markup
 What currency symbol should appear before the markup? Leave blank for none.
