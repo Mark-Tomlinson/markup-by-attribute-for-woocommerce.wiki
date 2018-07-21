@@ -2,7 +2,7 @@
 
 These instructions assume you are familiar with WooCommerce Product Attributes and Product Variations. If not, you may want to review the WooCommerce documentation on Product Attributes and Variable Products. Set up a few variable products to get the hang of it. Then come back here. We’ll wait.
 
-### Ready to dive in?
+## Ready to dive in?
 
 Note that steps 1, 3 and 4 below are standard WooCommerce Variable Product stuff. Step 2 is about the only process change you need to be concerned with. We’ve italicized some of the outcome changes you will notice in the other steps.
 
