@@ -35,14 +35,14 @@ Aenean ultricies mi vitae est. Mauris placerat eleifend leo.
 If `Overwrite` is chosen, the description would look something like the following after the prices are set.
 ```
 <span id="mbainfo">Product price $39.95
-Add  $5.00 for Logo
+Add $5.00 for Logo
 </span>
 ```
 If `Add pricing information` is chosen, the description would look something like the following after the prices are set.
 ```
 Aenean ultricies mi vitae est. Mauris placerat eleifend leo.
 <span id="mbainfo">Product price $39.95
-Add  $5.00 for Logo
+Add $5.00 for Logo
 </span>
 ```
 If `Do not add pricing information` is chosen, the description will remain untouched.
@@ -63,7 +63,7 @@ XX-Large (+3.456)
 And the description will appear like this,
 ```
 Product price $39.987
-Add  $5.432 for Logo
+Add $5.432 for Logo
 ```
 
 ### Currency Symbol Before Markup
