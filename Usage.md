@@ -27,6 +27,8 @@ Note that steps 1, 3 and 4 below are standard WooCommerce Variable Product stuff
       ```
     * **Because the markup description is bracketed in `<span>` tags, CSS can be used to modify its appearance on the product page.**
       ```
-      mbainfo { color: darkblue; }
+      #mbainfo {
+        color: darkblue;
+      }
       ```
     * _If you change the markup at a later date, repeat this step to recalculate the markup for this product. Or do not repeat the step to leave the previous markups unchanged._
