@@ -51,9 +51,20 @@ Aenean ultricies mi vitae est. Mauris placerat eleifend leo.
 ```
 
 ### Digits Below Decimal Point For Markups
-Number of digits that appear after the decimal point in markups. Valid values are 0 through 6.
+Number of digits that appear after the decimal point in markups. Valid values are 0 through 6. _(Default is 2)_
 
-This option affect
+This option affects both the options drop-down box and the variation description. If, for instance, it is set to 3, the options drop-down will appear to the customer something like this,
+```
+...
+Large
+X-Large (+1.123)
+XX-Large (+3.456)
+```
+And the description will appear like this,
+```
+Product price $39.987
+Add  $5.432 for Logo
+```
 
 ### Currency Symbol Before Markup
 What currency symbol should appear before the markup? Leave blank for none.
