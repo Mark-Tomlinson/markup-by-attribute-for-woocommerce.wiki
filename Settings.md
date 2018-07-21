@@ -72,7 +72,7 @@ What currency symbol should appear before the markup? Leave blank for none. _(De
 Self-explanatory. If set to the Japanese Yen symbol, ¥, the customer will see the following,
 ```
 Product price ¥1234
-Add  ¥1 for Logo
+Add ¥1 for Logo
 ```
 Symbol before and symbol after are not mutually exclusive.
 ### Currency Symbol After Markup
