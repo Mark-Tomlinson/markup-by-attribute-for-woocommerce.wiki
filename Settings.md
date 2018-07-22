@@ -10,6 +10,7 @@ Should Markup-by-Attribute add the currency symbol to the markup in the options 
 The currency symbol may be viewed by some as cluttering the options drop-down box.  This setting gives the option to include it,
 ```
 ...
+Medium
 Large
 X-Large (+$1.23)
 XX-Large (+$3.45)
@@ -17,6 +18,7 @@ XX-Large (+$3.45)
 Or not include it,
 ```
 ...
+Medium
 Large
 X-Large (+1.23)
 XX-Large (+3.45)
@@ -56,6 +58,7 @@ Number of digits that appear after the decimal point in markups. Valid values ar
 This option affects both the options drop-down box and the variation description. If, for instance, it is set to 3, the options drop-down will appear to the customer something like this,
 ```
 ...
+Medium
 Large
 X-Large (+1.123)
 XX-Large (+3.456)
@@ -69,7 +72,7 @@ Add $5.432 for Logo
 ### Currency Symbol Before Markup
 What currency symbol should appear before the markup? Leave blank for none. _(Default: $)_
 
-Self-explanatory. If set to the Japanese Yen symbol, ¥, the customer will see the following,
+If set to the Japanese Yen symbol, ¥, the customer will see the following,
 ```
 Product price ¥1234
 Add ¥1 for Logo
@@ -78,7 +81,7 @@ Symbol before and symbol after are not mutually exclusive.
 ### Currency Symbol After Markup
 What currency symbol should appear after the markup? Leave blank for none. _(Default: none)_
 
-Self-explanatory. If set to the Euro symbol, €, the customer will see the following,
+If set to the Euro symbol, €, the customer will see the following,
 ```
 Product price 34€
 Add 2€ for Logo
