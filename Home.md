@@ -16,6 +16,10 @@ Markup by Attribute solves this problem by allowing you to add a markup (or mark
 * Puts the price increase (or decrease) in the options drop-down box along side of the terms so customers can make informed decisions.
 * Writes a breakdown of the price modifications in the variation description so the itemization is visible to the customer.
 
+### Screenshots
+#### Markup by Attribute in action.
 ![Markup by Attribute in action.](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-4.png)
+#### Markup by Attribute can do negative markups as well.
 ![Markup by Attribute in action.](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-5.png)
+#### An example of Markup by Attribute with a Sale item.
 ![Markup by Attribute in action.](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-6.png)
