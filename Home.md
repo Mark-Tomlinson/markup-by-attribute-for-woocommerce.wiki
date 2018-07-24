@@ -17,3 +17,5 @@ Markup by Attribute solves this problem by allowing you to add a markup (or mark
 * Writes a breakdown of the price modifications in the variation description so the itemization is visible to the customer.
 
 ![Markup by Attribute in action.](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-4.png)
+![Markup by Attribute in action.](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-5.png)
+![Markup by Attribute in action.](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-6.png)
