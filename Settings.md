@@ -2,10 +2,11 @@ Markup by Attribute's settings can be found on the `WooCommerce` => `Settings` p
 
 ![Image](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-7.png)
 
-### Currency in Option Drop-down
-Should Markup-by-Attribute add the currency symbol to the markup in the options drop-down box?
-* Add the currency symbol to the markup in the options drop-down box.
-* Do NOT add the currency symbol to the markup in the options drop-down box. _(Default)_
+### Option Drop-down Behavior
+Should Markup-by-Attribute add the markup to the options drop-down box, and should the currency symbol be displayed?
+* Do NOT show the markup in the options drop-down box.
+* Show the markup WITH the currency symbol in the options drop-down box.
+* Show the markup WITHOUT the currency symbol in the options drop-down box. _(Default)_
 
 The currency symbol may be viewed by some as cluttering the options drop-down box.  This setting gives the option to include it,
 ```
