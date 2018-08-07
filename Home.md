@@ -6,7 +6,7 @@ Want to add $5 to every blue product you sell? Maybe you sell jewelry with birth
 
 ### Markup by Attribute Adds ‘Markup’ to Attribute Terms
 
-Markup by Attribute solves this problem by allowing you to add a markup (or markdown) to individual attribute terms. If the attribute is ‘color’, then Markup by Attribute allows you to add “+5” to Blue while leaving Green and Yellow alone. When you set regular and sale prices, every blue product will be $5.00 more.
+Markup by Attribute solves this problem by allowing you to add a markup (or markdown) to global attribute terms. If the attribute is 'color', then Markup by Attribute allows you to add "+5" to Blue while leaving Green and Yellow alone. When you set regular and sale prices, every blue product will be $5.00 more.
 
 ### Markup by Attribute:
 
