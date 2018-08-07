@@ -8,7 +8,7 @@ Should Markup-by-Attribute add the markup to the options drop-down box, and shou
 * Show the markup WITH the currency symbol in the options drop-down box.
 * Show the markup WITHOUT the currency symbol in the options drop-down box. _(Default)_
 
-The currency symbol may be viewed by some as cluttering the options drop-down box.  This setting gives the option to include it,
+The currency symbol may be viewed by some as cluttering the options drop-down box.  In fact, some may not want the markup to appear in the options drop-down at all.  This setting gives the option to include the currency symbol, 
 ```
 ...
 Medium
@@ -16,7 +16,7 @@ Large
 X-Large (+$1.23)
 XX-Large (+$3.45)
 ```
-Or not include it,
+Or not include the currency symbol,
 ```
 ...
 Medium
@@ -24,6 +24,15 @@ Large
 X-Large (+1.23)
 XX-Large (+3.45)
 ```
+Or not include the markup at all,
+```
+...
+Medium
+Large
+X-Large
+XX-Large
+```
+
 
 ### Description Behavior
 How should Markup-by-Attribute handle adding price markup information to the variation description?
