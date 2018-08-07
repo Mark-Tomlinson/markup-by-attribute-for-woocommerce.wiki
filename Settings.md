@@ -33,12 +33,11 @@ X-Large
 XX-Large
 ```
 
-
 ### Description Behavior
 How should Markup-by-Attribute handle adding price markup information to the variation description?
-* Overwrite the variation description with price information.
-* Add pricing information to the end of the existing description. _(Default)_
 * Do not add pricing information to the description field.
+* Add pricing information to the end of the existing description. _(Default)_
+* Overwrite the variation description with price information.
 
 Assume the description of a variation with a markup contains the following text before the prices are set.
 ```
