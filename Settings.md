@@ -24,7 +24,7 @@ Large
 X-Large (+$1.23)
 XX-Large (+$3.45)
 ```
-Or without the currency symbol,
+Or without the currency symbol.
 ```
 ...
 Medium
