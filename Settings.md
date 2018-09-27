@@ -8,7 +8,7 @@ Should Markup-by-Attribute add the markup to the options drop-down box, and shou
 * Show the markup WITH the currency symbol in the options drop-down box.
 * Show the markup WITHOUT the currency symbol in the options drop-down box. _(Default)_
 
-The currency symbol may be viewed by some as cluttering the options drop-down box.  In fact, some may not want the markup to appear in the options drop-down at all.  This setting gives the option to include the markup or not, and to include the currency symbol or not.
+The currency symbol may be viewed by some as cluttering the options drop-down box.  This setting gives the option to include the currency symbol,
 ```
 ...
 Medium
