@@ -1,6 +1,6 @@
 Markup by Attribute's settings can be found on the `WooCommerce` => `Settings` page, `Products` tab.
 
-![Image](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-7.png)
+![Image]()
 
 ### Option Drop-down Behavior
 Should Markup-by-Attribute add the markup to the options drop-down box, and should the currency symbol be displayed?
