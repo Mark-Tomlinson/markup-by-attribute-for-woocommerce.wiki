@@ -1,5 +1,4 @@
 Markup by Attribute's settings can be found on the `WooCommerce` => `Settings` page, `Products` tab.
-
 ![Markup-by-Attribute's Settings](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-7.png)
 ## Markup Display
 ### Option Drop-down Behavior
