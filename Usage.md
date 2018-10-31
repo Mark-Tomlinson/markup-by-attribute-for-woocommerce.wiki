@@ -8,11 +8,6 @@ Set up a few variable products to get the hang of it. Then come back here.  We'l
 
 ## Ready to dive in?
 
-Note that steps 1, 3 and 4 below are standard WooCommerce Variable Product stuff. Step 2 is about the only process change you need to be concerned with. We’ve italicized some of the outcome changes you will notice in the other steps.
-
-1.  Create global attributes and terms, if you haven’t already.  Global attributes are created on the `Products` >> `Attributes` page. (Markup by Attribute is not intended for attributes created on individual product admin pages, and will not work on those).
-    * For instance, the attribute ‘size’ may include the terms ‘X-Small’, ‘Small’, ‘Medium’, ‘Large’, and ‘X-Large’.
-    * The attribute ‘color’ may include the terms ‘Orange’, ‘Red’, ‘Violet’, ‘Blue’, ‘Green’, and ‘Yellow’.
 1.  **While creating new terms or editing existing ones, add the markup.**
     * **For each term, consider whether a markup or markdown is needed. Adding a logo to a shirt might increase the cost by $2.00. Extra small shirts might be 10% less.**
     * **Put the amount of the markup in the term’s Markup field on either the `Add new attribute` panel or the `Edit attribute` panel. Examples of valid values include: ‘-5’, ‘5.95’, ‘+5.678’, ‘7.5%’, and ‘-12%’.**
