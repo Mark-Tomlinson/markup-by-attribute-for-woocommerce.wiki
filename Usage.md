@@ -6,17 +6,17 @@ NOTE: These instructions assume you are familiar with WooCommerce Product Variat
 
 Set up a few variable products to get the hang of it. Then come back here.  We'll wait.
 
-## Ready to dive in?
+## Three Easy Steps
 
-1.  While creating new global attribute terms or editing existing ones, add the markup.
+1.  **While creating new global attribute terms or editing existing ones, add the markup.**
     * For each term, consider whether a markup or markdown is needed. Adding a logo to a shirt might increase the cost by $2.00. Extra small shirts might be 10% less.
     * Put the amount of the markup in the term’s Markup field on either the `Add new attribute` panel or the `Edit attribute` panel. Examples of valid values include: ‘-5’, ‘5.95’, ‘+5.678’, ‘7.5%’, and ‘-12%’.
     * Strings that are not recognized as numbers will be ignored. Numbers include 0 through 9, of course. But may also start with ‘+’ or ‘-‘, include a decimal point, and end with a percent symbol (‘%’).
-1.  Create product variations. (_NOTE: Markup by Attribute requires variable products because it changes the price of each variation_).
+1.  **Create product variations as you normally would.** (_NOTE: Markup by Attribute requires variable products because it changes the price of each variation_).
     * Change the product type to `Variable product`.
     * Select the attribute(s) you added the markups to on the `Attributes` tab. Be sure to check the `[X] Used for variations` checkbox.
     * On the Variations tab, select `Create variations from all attributes` and click `[Go]`.
-1.  Use the `Set regular price` and `Set sale price` bulk edit functions as you normally would.  (_NOTE: If you’ve already set the prices before installing Markup by Attribute, you will need to do it again to apply the markup_).
+1.  **Use the `Set regular price` and `Set sale price` bulk edit functions as you normally would.**  (_NOTE: If you’ve already set the prices before installing Markup by Attribute, you will need to do it again to apply the markup_).
     * The markup will be applied to the price according to the attribute terms associated with the variation.
     * A description of the markup will be added to the variation description.
       ```
