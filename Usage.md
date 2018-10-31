@@ -27,7 +27,7 @@ Set up a few variable products to get the hang of it. Then come back here.  We'l
 
 ## Advanced
 
-Because the markup description is bracketed in `<span>` tags, CSS can be used to modify its appearance on the product page.
+Because the markup description is bracketed in `<span>` tags, CSS can be used to modify its appearance on the product page. Simply modify the id '#mbainfo'.
 ```
 #mbainfo {
    color: salmon;
