@@ -16,17 +16,20 @@ Set up a few variable products to get the hang of it. Then come back here.  We'l
     * Change the product type to `Variable product`.
     * Select the attribute(s) you added the markups to on the `Attributes` tab. Be sure to check the `[X] Used for variations` checkbox.
     * On the Variations tab, select `Create variations from all attributes` and click `[Go]`.
-1.  Once you create your product variations, use the `Set regular price` and `Set sale price` bulk edit functions as you normally would.  (_NOTE: If you’ve already set the prices before installing Markup by Attribute, you will need to do it again to apply the markup_).
-    * The markup will be applied to the price according to the term associated with the variation.
+1.  Use the `Set regular price` and `Set sale price` bulk edit functions as you normally would.  (_NOTE: If you’ve already set the prices before installing Markup by Attribute, you will need to do it again to apply the markup_).
+    * The markup will be applied to the price according to the attribute terms associated with the variation.
     * A description of the markup will be added to the variation description.
       ```
       Product Price 18.95
       Add 2.00 for Logo
       ```
-    * **Because the markup description is bracketed in `<span>` tags, CSS can be used to modify its appearance on the product page.**
+    * If you change the markup at a later date, repeat this step to recalculate the markup for this product. Or do not repeat the step to leave the previous markups unchanged.
+
+## Advanced
+
+Because the markup description is bracketed in `<span>` tags, CSS can be used to modify its appearance on the product page.
       ```
       #mbainfo {
         color: salmon;
       }
       ```
-    * _If you change the markup at a later date, repeat this step to recalculate the markup for this product. Or do not repeat the step to leave the previous markups unchanged._
