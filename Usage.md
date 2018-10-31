@@ -8,10 +8,10 @@ Set up a few variable products to get the hang of it. Then come back here.  We'l
 
 ## Ready to dive in?
 
-1.  **While creating new terms or editing existing ones, add the markup.**
-    * **For each term, consider whether a markup or markdown is needed. Adding a logo to a shirt might increase the cost by $2.00. Extra small shirts might be 10% less.**
-    * **Put the amount of the markup in the term’s Markup field on either the `Add new attribute` panel or the `Edit attribute` panel. Examples of valid values include: ‘-5’, ‘5.95’, ‘+5.678’, ‘7.5%’, and ‘-12%’.**
-    * **Strings that are not recognized as numbers will be ignored. Numbers include 0 through 9, of course. But may also start with ‘+’ or ‘-‘, include a decimal point, and end with a percent symbol (‘%’).**
+1.  While creating new terms or editing existing ones, add the markup.
+    * For each term, consider whether a markup or markdown is needed. Adding a logo to a shirt might increase the cost by $2.00. Extra small shirts might be 10% less.
+    * Put the amount of the markup in the term’s Markup field on either the `Add new attribute` panel or the `Edit attribute` panel. Examples of valid values include: ‘-5’, ‘5.95’, ‘+5.678’, ‘7.5%’, and ‘-12%’.
+    * Strings that are not recognized as numbers will be ignored. Numbers include 0 through 9, of course. But may also start with ‘+’ or ‘-‘, include a decimal point, and end with a percent symbol (‘%’).
 1.  Create product variations. (You probably have already done this).
     * Change the product type to `Variable product`.
     * Select the attribute(s) you added the markups to on the `Attributes` tab. Be sure to check the `[X] Used for variations` checkbox.
