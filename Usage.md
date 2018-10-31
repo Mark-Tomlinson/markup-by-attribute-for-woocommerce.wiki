@@ -23,7 +23,8 @@ Set up a few variable products to get the hang of it. Then come back here.  We'l
       Product Price 18.95
       Add 2.00 for Logo
       ```
-    * If you change the markup at a later date, repeat this step to recalculate the markup for this product. Or do not repeat the step to leave the previous markups unchanged.
+    * _TIP_: If you change the markup at a later date, repeat this step to recalculate the markup for this product. Or do not repeat the step to leave the previous markups unchanged.
+    * _TIP_: Always set the regular price before setting a sale price. Percentage markups are calculated on the regular price, so they can not be applied to a sale price if the regular price has not been set.
 
 ## Advanced
 
