@@ -14,14 +14,14 @@ Set up a few variable products to get the hang of it. Then come back here.  We'l
 1.  **Create product variations as you normally would.**
     * Markup by Attribute requires variable products because it changes the price of each variation.
 1.  **Use the `Set regular price` and `Set sale price` bulk edit functions as you normally would.**  (_NOTE: If you’ve already set the prices before installing Markup by Attribute, you will need to do it again to apply the markup_).
-  * The markup will be applied to the price according to the attribute terms associated with the variation.
-  * A description of the markup will be added to the variation description.
+    * The markup will be applied to the price according to the attribute terms associated with the variation.
+    * A description of the markup will be added to the variation description.
       ```
       Product Price 18.95
       Add 2.00 for Logo
       ```
-  * _TIP_: If you change the markup at a later date, repeat this step to recalculate the markup for this product. Or do not repeat the step to leave the previous markups unchanged.
-  * _TIP_: Always set the regular price before setting a sale price. Percentage markups are calculated on the regular price, so they can not be applied to a sale price if the regular price has not been set.
+    * _TIP_: If you change the markup at a later date, repeat this step to recalculate the markup for this product. Or do not repeat the step to leave the previous markups unchanged.
+    * _TIP_: Always set the regular price before setting a sale price. Percentage markups are calculated on the regular price, so they can not be applied to a sale price if the regular price has not been set.
 
 ## Advanced
 
