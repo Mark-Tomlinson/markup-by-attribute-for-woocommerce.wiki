@@ -17,7 +17,7 @@ Set up a few variable products to get the hang of it. Then come back here.  We'l
     * Select the attribute(s) you added the markups to on the `Attributes` tab. Be sure to check the `[X] Used for variations` checkbox.
     * On the Variations tab, select `Create variations from all attributes` and click `[Go]`.
 1.  Once you create your product variations, use the `Set regular price` and `Set sale price` bulk edit functions as you normally would.
-    * **Even if you’ve already set the prices before installing Markup by Attribute, you will need to do it again to apply the markup.**
+    * _If you’ve already set the prices before installing Markup by Attribute, you will need to do it again to apply the markup_.
     * _The markup will be applied to the price according to the term associated with the variation._
     * _A description of the markup will be added to the variation description._
       ```
