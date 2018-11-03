@@ -31,4 +31,3 @@ Because the markup description is bracketed in `<span>` tags, CSS can be used to
    color: salmon;
 }
 ```
-![Adding Markups to Attributes](https://vimeo.com/298688142)
