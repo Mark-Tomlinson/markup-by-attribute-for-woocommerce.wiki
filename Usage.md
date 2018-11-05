@@ -11,6 +11,7 @@ Set up a few variable products to get the hang of it. Then come back here.  We'l
 1.  **While creating new global attribute terms or editing existing ones, add the markup.**
     * If the option needs a markup, put the amount of the markup in the term’s Markup field on either the `Add new attribute` panel or the `Edit attribute` panel.
     * Examples of valid values include: ‘-5’, ‘5.95’, ‘+5.678’, ‘7.5%’, and ‘-12%’.
+    https://vimeo.com/298688142
 1.  **Create product variations as you normally would.**
     * Markup by Attribute requires variable products because it changes the price of each variation.
 1.  **Use the `Set regular price` and `Set sale price` bulk edit functions as you normally would.**  (_NOTE: If you’ve already set the prices before installing Markup by Attribute, you will need to do it again to apply the markup_).
