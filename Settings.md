@@ -64,7 +64,7 @@ Since the variation description is changed when the regular price of a product i
 ## Round Markup
 Some stores want prices with specific numbers below the decimal place (such as xx.00 or xx.95). Rounding percentage markups will keep the value below the decimal.
 
-Assume you like to have all prices end in '95'. You have a product that you have priced at $44.95 USD and extra small is marked down by 5%.  Since 5% of $44.95 is $2.25, the final price will be $42.70 USD and you will lose the '95' at the end.
+Assume it is important to you that all prices end in '95'. You have a product that you have priced at $44.95 USD and extra small is marked down by 5%.  Since 5% of $44.95 is $2.25, the final price will be $42.70 USD and you will lose the '95' at the end.
 ```
 Product price $44.95
 Subtract $2.25 for X-Small
