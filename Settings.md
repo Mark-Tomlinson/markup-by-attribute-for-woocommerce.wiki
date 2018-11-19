@@ -7,7 +7,7 @@ Should Markup-by-Attribute add the markup to the options drop-down box, and shou
 * Show the markup WITHOUT the currency symbol in the options drop-down box. _(Default)_
 
 This setting gives the option to not include the markup at all,
-
+```
 ...
 Medium
 Large
@@ -15,7 +15,7 @@ X-Large
 XX-Large
 ```
 Or display the markup with the currency symbol,
-
+```
 ...
 Medium
 Large
@@ -64,21 +64,19 @@ Since the variation description is changed when the regular price of a product i
 ## Round Markup
 Some stores want prices with specific numbers below the decimal place (such as xx.00 or xx.95). Rounding percentage markups will keep the value below the decimal.
 
-You've probably noticed that large retailers like to use x.95 or x.99 at the end of their prices.
-```
-Product price $44.95
-Subtract $2.00 for X-Small
-Add $5.00 for Logo
-
-$47.95
-```
-But,
+Assume your store likes to have all prices end in '95'. You have a product that you have priced at $44.95 USD and extra small is marked down by 5%.  Since 5% of $44.95 is $2.25, the final price will be $42.70 USD and you will lose the '95' at the end.
 ```
 Product price $44.95
 Subtract $2.25 for X-Small
-Add $5.00 for Logo
 
-$47.70 $42.70
+$42.70
+```
+With **Round Markup** set on, $2.25 becomes $2.00.  When subtracted from $44.95, the final price is $42.95 USD. Therefore, the '95' after the decimal point is retained.
+```
+Product price $44.95
+Subtract $2.00 for X-Small
+
+$42.95
 ```
 
 ## Variation Max
