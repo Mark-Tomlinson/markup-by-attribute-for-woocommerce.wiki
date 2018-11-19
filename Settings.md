@@ -65,6 +65,13 @@ Since the variation description is changed when the regular price of a product i
 Some stores want prices with specific numbers below the decimal place (such as xx.00 or xx.95). Rounding percentage markups will keep the value below the decimal.
 
 You've probably noticed that large retailers like to use x.95 or x.99 at the end of their prices.
+```
+Product price $44.95
+Subtract $2.00 for X-Small
+Add $5.00 for Logo
+
+$47.95
+```
 
 ## Variation Max
 Use Cautiously: WooCommerce limits the number of linked variations you can create at a time to 50 to prevent server overload. To create more, you can run 'Create variations from all attributes' again, but this creates variations out of order. If you will have more than 50 variations of a product AND the order in the admin console is important, then set this number higher. _(Default: 50)_
