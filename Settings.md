@@ -7,6 +7,7 @@ Should Markup-by-Attribute add the markup to the options drop-down box, and shou
 * Show the markup WITHOUT the currency symbol in the options drop-down box. _(Default)_
 
 This setting gives the option to not include the markup at all,
+
 ...
 Medium
 Large
@@ -14,7 +15,7 @@ X-Large
 XX-Large
 ```
 Or display the markup with the currency symbol,
-```
+
 ...
 Medium
 Large
