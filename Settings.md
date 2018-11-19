@@ -1,7 +1,6 @@
 Markup by Attribute's settings can be found on the `WooCommerce` => `Settings` page, `Products` tab.
 ![Markup-by-Attribute's Settings](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-7.png)
-## Markup Display
-### Option Drop-down Behavior
+## Option Drop-down Behavior
 Should Markup-by-Attribute add the markup to the options drop-down box, and should the currency symbol be displayed?
 * Do NOT show the markup in the options drop-down box.
 * Show the markup WITH the currency symbol in the options drop-down box.
@@ -33,7 +32,7 @@ XX-Large (+3.45)
 ```
 Because the product options drop-down box is generated when the product page is loaded, changes to this setting take place immediately.
 
-### Description Behavior
+## Description Behavior
 How should Markup-by-Attribute handle adding price markup information to the variation description?
 * Do not add pricing information to the description field.
 * Add pricing information to the end of the existing description. _(Default)_
@@ -61,6 +60,9 @@ If `Do not add pricing information` is chosen, the description will remain untou
 Aenean ultricies mi vitae est. Mauris placerat eleifend Leo.
 ```
 Since the variation description is changed when the regular price of a product is updated, this setting does not have effect until new regular prices are generated. Note that changing the sale price of a product will not update the description.
-## Other Settings
-### Variation Max
+
+##Round Markup
+Some stores want prices with specific numbers below the decimal place (such as xx.00 or xx.95). Rounding percentage markups will keep the value below the decimal.
+
+## Variation Max
 Use Cautiously: WooCommerce limits the number of linked variations you can create at a time to 50 to prevent server overload. To create more, you can run 'Create variations from all attributes' again, but this creates variations out of order. If you will have more than 50 variations of a product AND the order in the admin console is important, then set this number higher. _(Default: 50)_
