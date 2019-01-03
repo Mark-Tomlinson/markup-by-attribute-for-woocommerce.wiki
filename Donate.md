@@ -4,4 +4,4 @@ My name is Mark Tomlinson, and I developed Markup by Attribute to fill a need on
 
 If you like Markup by Attribute and want to encourage me to continue to support it and add features, the best way of doing that is with a small donation. 
 
-<a style="border-style:solid;" href="https://www.paypal.me/MT2Dev/15" rel="nofollow">Donate to this plugin!</a>
+<a style="border-style:solid; border-color:black" href="https://www.paypal.me/MT2Dev/15" rel="nofollow">Donate to this plugin!</a>
