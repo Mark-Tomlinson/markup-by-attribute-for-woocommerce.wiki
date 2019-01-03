@@ -9,4 +9,4 @@ If you like Markup by Attribute and want to encourage me to continue to support 
 * [$15 USD](https://www.paypal.me/MT2Dev/15)
 * [$25 USD](https://www.paypal.me/MT2Dev/25)
 * [$50 USD](https://www.paypal.me/MT2Dev/50)
-* [Other](https://www.paypal.me/MT2Dev/)
+* [Other](https://www.paypal.me/MT2Dev/??)
