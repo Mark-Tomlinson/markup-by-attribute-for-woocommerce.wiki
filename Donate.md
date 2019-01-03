@@ -5,3 +5,4 @@ My name is Mark Tomlinson, and I developed Markup by Attribute to fill a need on
 If you like Markup by Attribute and want to encourage me to continue to support it and to add the features you want, the best way of doing that is with a small donation. The link below defaults to a small donation of $15 USD, but feel free to donate any amount you feel is appropriate.
 
 ### [Donate to this plugin!](https://www.paypal.me/MT2Dev/15)
+[Help me support you.](https://www.paypal.me/MT2Dev/15)
