@@ -4,12 +4,4 @@ My name is Mark Tomlinson, and I developed Markup by Attribute to fill a need on
 
 If you like Markup by Attribute and want to encourage me to continue to support it and add features, the best way of doing that is with a small donation. 
 
-<a style="font: bold 11px Arial;
-  text-decoration: none;
-  background-color: #EEEEEE;
-  color: #333333;
-  padding: 2px 6px 2px 6px;
-  border-top: 1px solid #CCCCCC;
-  border-right: 1px solid #333333;
-  border-bottom: 1px solid #333333;
-  border-left: 1px solid #CCCCCC;" href="https://www.paypal.me/MT2Dev/15" rel="nofollow">Donate to this plugin!</a>
+<a targe="_blank" href="https://www.paypal.me/MT2Dev/15" rel="nofollow">Donate to this plugin!</a>
