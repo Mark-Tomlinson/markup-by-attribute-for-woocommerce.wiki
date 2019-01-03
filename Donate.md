@@ -10,3 +10,10 @@ If you like Markup by Attribute and want to encourage me to continue to support 
 * [$25 USD](https://www.paypal.me/MT2Dev/25)
 * [$50 USD](https://www.paypal.me/MT2Dev/50)
 * [Other](https://www.paypal.me/MT2Dev/??)
+
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+<input type="hidden" name="cmd" value="_s-xclick" />
+<input type="hidden" name="hosted_button_id" value="TK2BKRW474J8S" />
+<input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Donate with PayPal button" />
+<img alt="" border="0" src="https://www.paypal.com/en_US/i/scr/pixel.gif" width="1" height="1" />
+</form>
