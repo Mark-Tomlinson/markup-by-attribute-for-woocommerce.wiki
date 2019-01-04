@@ -15,17 +15,17 @@ This setting gives the option to not include the markup at all,
 
 Or display the markup with the currency symbol,
 
-> Medium
-> Large
-> X-Large (+$1.23)
-> XX-Large (+$3.45)
+> Medium  
+> Large  
+> X-Large (+$1.23)  
+> XX-Large (+$3.45)  
 
 Or without the currency symbol.
 
-> Medium
-> Large
-> X-Large (+1.23)
-> XX-Large (+3.45)
+> Medium  
+> Large  
+> X-Large (+1.23)  
+> XX-Large (+3.45)  
 
 Because the product options drop-down box is generated when the product page is loaded, changes to this setting take place immediately.
 
@@ -36,15 +36,15 @@ How should Markup-by-Attribute handle adding price markup information to the var
 * Overwrite the variation description with price information.
 
 Assume the description of a variation with a markup contains the following text before the prices are set.
-```
-Aenean ultricies mi vitae est. Mauris placerat eleifend Leo.
-```
+
+> Aenean ultricies mi vitae est. Mauris placerat eleifend Leo.
+
 If `Overwrite` is chosen, the description would look something like the following after the prices are set.
-```
-<span id="mbainfo">Product price $39.95
-Add $5.00 for Logo
-</span>
-```
+
+> <span id="mbainfo">Product price $39.95  
+> Add $5.00 for Logo  
+> </span>  
+
 If `Add pricing information` is chosen, the description would look something like the following after the prices are set.
 ```
 Aenean ultricies mi vitae est. Mauris placerat eleifend Leo.
