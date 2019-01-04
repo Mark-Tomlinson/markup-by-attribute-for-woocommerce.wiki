@@ -63,14 +63,19 @@ Since the variation description is changed when the regular price of a product i
 
 ## Use Sale Price for Markup
 Price adjustments are calculated based on the normal price of the product, even if the sales price is present. This option tells Markup-by-Attribute to use the sale price for percentage markups.
+
 _Keep in mind that regular price adjustments will always be displayed in the Attribute drop-down menu and in the product description regardless of this setting._
 
+In the example below
 
 ```
-Product price $44.95
-Subtract $2.25 for X-Small
+Size
+XX-Large (+4.50)
 
-$42.70
+Product price $44.95
+Add $4.50 for XX-Large
+
+~~$49.45~~ $44.45
 ```
 With **Round Markup** set on, $2.25 becomes $2.00.  When subtracted from $44.95, the final price is $42.95 USD. Therefore, the '95' after the decimal point is retained.
 ```
