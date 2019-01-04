@@ -66,7 +66,7 @@ Price adjustments are calculated based on the normal price of the product, even 
 
 _Keep in mind that regular price adjustments will always be displayed in the Attribute drop-down menu and in the product description regardless of this setting._
 
-In the example below, the regular price is $44.95, but the product is on sale for $39.95. Extra-extra-large adds 10% to the price, or $4.50 when calculated against the regular price of $44.95. The default behavior of Use Sale Price for Markup is to use the regular price to calculate the markup, so the sale price is $39.95 + $4.50 = $44.45.
+In the example below, the regular price is $44.95, but the product is on sale for $39.95. Extra-extra-large adds 10% to the price, or $4.50 when calculated against the regular price of $44.95. The default behavior of **Use Sale Price for Markup** is to use the regular price to calculate the markup, so the sale price is $39.95 + $4.50 = $44.45.
 
 > Size  
 >> XX-Large (+4.50)
@@ -76,13 +76,15 @@ In the example below, the regular price is $44.95, but the product is on sale fo
 > 
 > ~~$49.45~~ $44.45
 
-With **Round Markup** set on, $2.25 becomes $2.00.  When subtracted from $44.95, the final price is $42.95 USD. Therefore, the '95' after the decimal point is retained.
-```
-Product price $44.95
-Subtract $2.00 for X-Small
+In the example below, the regular price is $44.95, but the product is on sale for $39.95. Extra-extra-large adds 10% to the price, or $4.50 when calculated against the regular price of $44.95. The default behavior of **Use Sale Price for Markup** is to use the regular price to calculate the markup, so the sale price is $39.95 + $4.00 = $43.95.
 
-$42.95
-```
+> Size  
+>> XX-Large (+4.50)
+> 
+> Product price $44.95  
+> Add $4.50 for XX-Large
+> 
+> ~~$49.45~~ $43.95
 
 ## Round Markup
 Some stores want prices with specific numbers below the decimal place (such as xx.00 or xx.95). Rounding percentage markups will keep the value below the decimal.
