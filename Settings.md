@@ -68,12 +68,10 @@ _Keep in mind that regular price adjustments will always be displayed in the Att
 
 In the example below
 
-> Size
->
+> Size  
 > XX-Large (+4.50)
 > 
-> Product price $44.95
-
+> Product price $44.95  
 > Add $4.50 for XX-Large
 > 
 > ~~$49.45~~ $44.45
