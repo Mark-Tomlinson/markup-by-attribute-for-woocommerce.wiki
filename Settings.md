@@ -7,29 +7,26 @@ Should Markup-by-Attribute add the markup to the options drop-down box, and shou
 * Show the markup WITHOUT the currency symbol in the options drop-down box. _(Default)_
 
 This setting gives the option to not include the markup at all,
-```
-...
-Medium
-Large
-X-Large
-XX-Large
-```
+
+> Medium  
+> Large  
+> X-Large  
+> XX-Large  
+
 Or display the markup with the currency symbol,
-```
-...
-Medium
-Large
-X-Large (+$1.23)
-XX-Large (+$3.45)
-```
+
+> Medium
+> Large
+> X-Large (+$1.23)
+> XX-Large (+$3.45)
+
 Or without the currency symbol.
-```
-...
-Medium
-Large
-X-Large (+1.23)
-XX-Large (+3.45)
-```
+
+> Medium
+> Large
+> X-Large (+1.23)
+> XX-Large (+3.45)
+
 Because the product options drop-down box is generated when the product page is loaded, changes to this setting take place immediately.
 
 ## Description Behavior
