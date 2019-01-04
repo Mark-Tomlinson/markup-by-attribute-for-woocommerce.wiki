@@ -76,7 +76,7 @@ In the example below, the regular price is $44.95, but the product is on sale fo
 > 
 > ~~$49.45~~ $44.45
 
-In the example below, the regular price is $44.95, but the product is on sale for $39.95. Extra-extra-large adds 10% to the price, or $4.50 when calculated against the regular price of $44.95. The default behavior of **Use Sale Price for Markup** is to use the regular price to calculate the markup, so the sale price is $39.95 + $4.00 = $43.95.
+In the same example, if we set **Use Sale Price for Markup** on Markup by Attribute will use the sale price to calculate the markup, so the final price is $39.95 + $4.00 = $43.95.
 
 > Size  
 >> XX-Large (+4.50)
@@ -85,6 +85,8 @@ In the example below, the regular price is $44.95, but the product is on sale fo
 > Add $4.50 for XX-Large
 > 
 > ~~$49.45~~ $43.95
+
+Notice that the drop-down box and description remain with $4.50 in them. This is necessary so that sales can be turned off without having to recalculate the markup and rewritting the descriptions.
 
 ## Round Markup
 Some stores want prices with specific numbers below the decimal place (such as xx.00 or xx.95). Rounding percentage markups will keep the value below the decimal.
