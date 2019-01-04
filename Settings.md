@@ -61,6 +61,25 @@ Aenean ultricies mi vitae est. Mauris placerat eleifend Leo.
 ```
 Since the variation description is changed when the regular price of a product is updated, this setting does not have effect until new regular prices are generated. Note that changing the sale price of a product will not update the description.
 
+## Use Sale Price for Markup
+Price adjustments are calculated based on the normal price of the product, even if the sales price is present. This option tells Markup-by-Attribute to use the sale price for percentage markups.
+_Keep in mind that regular price adjustments will always be displayed in the Attribute drop-down menu and in the product description regardless of this setting._
+
+
+```
+Product price $44.95
+Subtract $2.25 for X-Small
+
+$42.70
+```
+With **Round Markup** set on, $2.25 becomes $2.00.  When subtracted from $44.95, the final price is $42.95 USD. Therefore, the '95' after the decimal point is retained.
+```
+Product price $44.95
+Subtract $2.00 for X-Small
+
+$42.95
+```
+
 ## Round Markup
 Some stores want prices with specific numbers below the decimal place (such as xx.00 or xx.95). Rounding percentage markups will keep the value below the decimal.
 
