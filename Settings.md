@@ -46,16 +46,16 @@ If `Overwrite` is chosen, the description would look something like the followin
 > </span>  
 
 If `Add pricing information` is chosen, the description would look something like the following after the prices are set.
-```
-Aenean ultricies mi vitae est. Mauris placerat eleifend Leo.
-<span id="mbainfo">Product price $39.95
-Add $5.00 for Logo
-</span>
-```
+
+> Aenean ultricies mi vitae est. Mauris placerat eleifend Leo.  
+> <span id="mbainfo">Product price $39.95  
+> Add $5.00 for Logo  
+> </span>  
+
 If `Do not add pricing information` is chosen, the description will remain untouched.
-```
-Aenean ultricies mi vitae est. Mauris placerat eleifend Leo.
-```
+
+> Aenean ultricies mi vitae est. Mauris placerat eleifend Leo.
+
 Since the variation description is changed when the regular price of a product is updated, this setting does not have effect until new regular prices are generated. Note that changing the sale price of a product will not update the description.
 
 ## Use Sale Price for Markup
@@ -84,6 +84,8 @@ In the same example, if we check the **Use Sale Price for Markup** box, Markup b
 > ~~$49.45~~ $43.95
 
 Notice that the drop-down box and description remain with $4.50 in them. This is necessary so that sales can be turned off without having to recalculate the markup and rewriting the descriptions.
+
+This setting does not take effect until new sale prices are generated.
 
 ## Round Markup
 Some stores want prices with specific numbers below the decimal place (such as xx.00 or xx.95). Rounding percentage markups will keep the value below the decimal.
