@@ -1,6 +1,7 @@
 Markup by Attribute's settings can be found on the `WooCommerce` => `Settings` page, `Products` tab.
 ![Markup-by-Attribute's Settings](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-7.png)
-## Option Drop-down Behavior
+## Markup Display
+### Option Drop-down Behavior
 Should Markup-by-Attribute add the markup to the options drop-down box, and should the currency symbol be displayed?
 * Do NOT show the markup in the options drop-down box.
 * Show the markup WITH the currency symbol in the options drop-down box.
@@ -29,7 +30,7 @@ Or without the currency symbol.
 
 Because the product options drop-down box is generated when the product page is loaded, changes to this setting take place immediately.
 
-## Description Behavior
+### Description Behavior
 How should Markup-by-Attribute handle adding price markup information to the variation description?
 * Do not add pricing information to the description field.
 * Add pricing information to the end of the existing description. _(Default)_
@@ -58,7 +59,8 @@ If `Do not add pricing information` is chosen, the description will remain untou
 
 Since the variation description is changed when the regular price of a product is updated, this setting does not have effect until new regular prices are generated. Note that changing the sale price of a product will not update the description.
 
-## Use Sale Price for Markup
+## Markup Calculation
+### Use Sale Price for Markup
 Price adjustments are calculated based on the normal price of the product, even if the sales price is present. This option tells Markup-by-Attribute to use the sale price for percentage markups.
 
 _Keep in mind that regular price adjustments will always be displayed in the Attribute drop-down menu and in the product description regardless of this setting._
@@ -87,7 +89,7 @@ Notice that the drop-down box and description remain with $4.50 in them. This is
 
 This setting does not take effect until new sale prices are generated.
 
-## Round Markup
+### Round Markup
 Some stores want prices with specific numbers below the decimal place (such as xx.00 or xx.95). Rounding percentage markups will keep the value below the decimal.
 
 Assume it is important to you that all prices end in '95'. You have a product that you have priced at $44.95 USD and extra-small is marked down by 5%.  Since 5% of $44.95 is $2.25, the final price will be $42.70 USD and you will lose the '95' at the end.
@@ -104,6 +106,6 @@ Subtract $2.00 for X-Small
 
 $42.95
 ```
-
-## Variation Max
+## Other
+### Variation Max
 Use Cautiously: WooCommerce limits the number of linked variations you can create at a time to 50 to prevent server overload. To create more, you can run 'Create variations from all attributes' again, but this creates variations out of order. If you will have more than 50 variations of a product AND the order in the admin console is important, then set this number higher. _(Default: 50)_
