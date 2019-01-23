@@ -1,6 +1,6 @@
 ## Manual Installation
 
-1. Download the Markup by Attribute for WooCommerce ZIP file.
+1. Download the Markup by Attribute for WooCommerce ZIP file from https://wordpress.org/plugins/markup-by-attribute-for-woocommerce/.
 1. Unzip the plugin files to the /wp-content/plugins/markup-by-attribute-for-woocommerce directory.
 1. Activate the plugin through the `Plugins` page in WordPress.
 
