@@ -99,18 +99,18 @@ Some stores want prices with specific numbers below the decimal place (such as x
 
 Assume it is important to you that all prices end in '95'. You have a product that you have priced at $44.95 USD and extra-small is marked down by 5%.  Since 5% of $44.95 is $2.25, the final price will be $42.70 USD and you will lose the '95' at the end.
 
-> Product price $44.95
-> Subtract $2.25 for X-Small
+> Product price $44.95 
+> Subtract $2.25 for X-Small 
 > 
-> $42.70
+> $42.70 
 
 With **Round Markup** set on, $2.25 becomes $2.00.  When subtracted from $44.95, the final price is $42.95 USD. Therefore, the '95' after the decimal point is retained.
 
-> Product price $44.95
-> Subtract $2.00 for X-Small
+> Product price $44.95 
+> Subtract $2.00 for X-Small 
 > 
-> $42.95
-```
+> $42.95 
+
 ## Other
 ### Variation Max
 Use Cautiously: WooCommerce limits the number of linked variations you can create at a time to 50 to prevent server overload. To create more, you can run 'Create variations from all attributes' again, but this creates variations out of order. If you will have more than 50 variations of a product AND the order in the admin console is important, then set this number higher. _(Default: 50)_
