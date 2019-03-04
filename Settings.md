@@ -33,6 +33,18 @@ Because the product options drop-down box is generated when the product page is 
 ### Include the Increase (Decrease) in the Term Name
 Rewrite the names of the attribute terms to include the increase or decrease. This allows compatibility with plugins that replace the options drop-down box. Uses the drop-down list behavior settings (see above).
 
+With this option off
+> Name	Blue   
+> Slug	blue  
+> Description	(Markup: +2%)  
+> Markup (or markdown)	+2%  
+
+With this setting turned on
+> Name	Blue (+2%)
+> Slug	blue  
+> Description	(Markup: +2%)  
+> Markup (or markdown)	+2%  
+
 _Note: Percentage markups will be displayed only as a percentage._
 
 _Note: If this option is used and later turned off, you will have to update the attribute terms to remove the markup from the name. This can be accomplished by selecting the term for edit and then clicking the [Update] button without changing anything else._
