@@ -30,6 +30,11 @@ Or without the currency symbol.
 
 Because the product options drop-down box is generated when the product page is loaded, changes to this setting take place immediately.
 
+### Include the Increase (Decrease) in the Term Name
+Rewrite the names of the attribute terms to include the increase (decrease). This allows compatibility with plugins that replace the options drop-down box. Uses the drop-down list behavior settings (see above).
+
+Because this setting affects the attribute term names individually, changes do not take place until the term is edited and saved.
+
 ### Description Behavior
 How should Markup-by-Attribute handle adding price markup information to the variation description?
 * Do not add pricing information to the description field.
