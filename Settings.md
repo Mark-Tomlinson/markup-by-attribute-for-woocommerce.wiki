@@ -34,34 +34,16 @@ Because the product options drop-down box is generated when the product page is 
 Rewrite the names of the attribute terms to include the increase or decrease. This allows compatibility with plugins that replace the options drop-down box. Uses the drop-down list behavior settings (see above).
 
 With this option off  
-<table>
-  <tr>
-    <th>Name</th>
-    <th>Blue</th>
-  </tr>
-  <tr>
-    <th>Slug</th>
-    <th>blue</th>
-  </tr>
-  <tr>
-    <th>Description</th>
-    <th>(Markup +2.5%)</th>
-  </tr>
-  <tr>
-    <th>Markup (or markdown)</th>
-    <th>+2.5%</th>
-  </tr>
-</table>
-> Name  > Blue  
-> Slug  > blue   
-| Description | (Markup: +2%) |  
-| Markup (or markdown) | +2% |  
+> Name: **Blue**  
+> Slug: blue   
+> Description: (Markup: +2.5%)  
+> Markup (or markdown): +2.5%  
 
 With this setting turned on
-> Name                  Blue (+2%)  
-> Slug                  blue  
-> Description           (Markup: +2%)  
-> Markup (or markdown)  +2%  
+> Name: **Blue (+2.5%)**  
+> Slug: blue  
+> Description: (Markup: +2.5%)  
+> Markup (or markdown): +2.5%  
 
 _Note: Percentage markups will be displayed only as a percentage._
 
