@@ -52,8 +52,8 @@ With this option off
     <th>+2.5%</th>
   </tr>
 </table>
-| Name | Blue |  
-| Slug | blue |  
+> Name  > Blue  
+> Slug  > blue   
 | Description | (Markup: +2%) |  
 | Markup (or markdown) | +2% |  
 
