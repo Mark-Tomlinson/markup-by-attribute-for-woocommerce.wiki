@@ -34,10 +34,10 @@ Because the product options drop-down box is generated when the product page is 
 Rewrite the names of the attribute terms to include the increase or decrease. This allows compatibility with plugins that replace the options drop-down box. Uses the drop-down list behavior settings (see above).
 
 With this option off
-> Name                  Blue  
-> Slug                  blue  
-> Description           (Markup: +2%)  
-> Markup (or markdown)  +2%  
+| Name | Blue |
+| Slug | blue |
+| Description | (Markup: +2%) |
+| Markup (or markdown) | +2% |
 
 With this setting turned on
 > Name                  Blue (+2%)  
