@@ -14,6 +14,8 @@ Set up a few variable products to get the hang of it. Then come back here.  We'l
     [Vimeo](https://player.vimeo.com/video/298688142)
 1.  **Create product variations as you normally would.**
     * Markup by Attribute requires variable products because it changes the price of each variation.
+    * Using `Create variations from all attributes` is the easiest way to ensure you have all combinations.
+    * Do not have a variation with "Any" in an attribute with a markup, because WooCommerce will choose that variation instead of the one with the markup. (For instance, a variation with "Any size" will be chosen instead of one with "XX-Large".)
 1.  **Use the `Set regular price` and `Set sale price` bulk edit functions as you normally would.**  (_NOTE: If you’ve already set the prices before installing Markup by Attribute, you will need to do it again to apply the markup_).
     * The markup will be applied to the price according to the attribute terms associated with the variation.
     * A description of the markup will be added to the variation description.
