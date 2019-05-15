@@ -30,27 +30,6 @@ Or without the currency symbol.
 
 Because the product options drop-down box is generated when the product page is loaded, changes to this setting take place immediately.
 
-### Include the Increase (Decrease) in the Term Name
-Rewrite the names of the attribute terms to include the increase or decrease. This allows compatibility with plugins that replace the options drop-down box. Uses the drop-down list behavior settings (see above).
-
-With this option **off**  
-> Name: **_Blue_**  
-> Slug: blue   
-> Description: (Markup: +2.5%)  
-> Markup (or markdown): +2.5%  
-
-With this setting turned **on**  
-> Name: **_Blue (+2.5%)_**  
-> Slug: blue  
-> Description: (Markup: +2.5%)  
-> Markup (or markdown): +2.5%  
-
-_Note: Percentage markups will be displayed only as a percentage._
-
-_Note: If this option is used and later turned off, you will have to update the attribute terms to remove the markup from the name. This can be accomplished by selecting the term for edit and then clicking the [Update] button without changing anything else._
-
-Because this setting affects the attribute term names individually, changes do not take place until the term is edited and saved.
-
 ### Description Behavior
 How should Markup-by-Attribute handle adding price markup information to the variation description?
 * Do not add pricing information to the description field.
