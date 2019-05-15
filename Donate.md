@@ -6,6 +6,8 @@ My name is Mark Tomlinson, and I developed Markup by Attribute to fill a need on
 ## Help Me Continue Support
 If you like Markup by Attribute, want to encourage me to continue to support it, and to add the features you want, the best way of doing that is with a small donation. The links below default to small donations, but feel free to donate any amount you feel is appropriate.
 
+* [$5 USD](https://www.paypal.me/MT2Dev/5)
+* [$10 USD](https://www.paypal.me/MT2Dev/10)
 * [$15 USD](https://www.paypal.me/MT2Dev/15)
 * [$25 USD](https://www.paypal.me/MT2Dev/25)
 * [$50 USD](https://www.paypal.me/MT2Dev/50)
