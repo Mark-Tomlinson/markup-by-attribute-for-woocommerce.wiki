@@ -15,7 +15,7 @@ Set up a few variable products to get the hang of it. Then come back here.  We'l
 1.  **Create product variations as you normally would.**
     * Markup by Attribute requires variable products because it changes the price of each variation.
     * Using `Create variations from all attributes` is the easiest way to ensure you have all combinations.
-    * Do not have a variation with "Any" in an attribute with a markup because WooCommerce will choose the "Any" variation regardless of others that may exist. (So if XX-Large is 5% more, you can not have one variation for "XX-Large" and another for "Any size" to cover the rest, because WooCommerce assumes Any includes XX-Large.)
+    * Do not have a variation with “Any” in an attribute with a markup because WooCommerce will choose the “Any” variation regardless of others that may exist. (So if XX-Large is 5% more, you cannot have one variation for “XX-Large” and another for “Any size” to cover the rest because WooCommerce assumes Any includes XX-Large.)
 1.  **Use the `Set regular price` and `Set sale price` bulk edit functions as you normally would.**  (_NOTE: If you’ve already set the prices before installing Markup by Attribute, you will need to do it again to apply the markup_).
     * The markup will be applied to the price according to the attribute terms associated with the variation.
     * A description of the markup will be added to the variation description.
@@ -23,12 +23,12 @@ Set up a few variable products to get the hang of it. Then come back here.  We'l
       Product Price 18.95
       Add 2.00 for Logo
       ```
-    * _TIP_: If you change the markup at a later date, repeat this step to recalculate the markup for this product. Or do not repeat the step to leave the previous markups unchanged.
-    * _TIP_: Always set the regular price before setting a sale price. Percentage markups are calculated on the regular price, so they can not be applied to a sale price if the regular price has not been set.
+    * _TIP_: If you change the markup later, repeat this step to recalculate the markup for this product. Or do not repeat the step to leave the previous markups unchanged.
+    * _TIP_: Always set the regular price before setting a sale price. Percentage markups are calculated on the regular price, so they cannot be applied to a sale price if the regular price has not been set.
 
 ## Advanced
 
-Because the markup description is bracketed in `<span>` tags, CSS can be used to modify its appearance on the product page. Simply modify the id "#mbainfo".
+Because the markup description is bracketed in `<span>` tags, CSS can be used to modify its appearance on the product page. Simply modify the id “#mbainfo”.
 ```
 #mbainfo {
    color: salmon;
