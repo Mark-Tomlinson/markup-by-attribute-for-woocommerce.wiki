@@ -12,7 +12,7 @@ Markup by Attribute solves this problem by allowing you to add a markup (or mark
 
 * Can create a fixed value markup (such as $5.00), or a percentage markup (such as 5%).
 * The markup value can be positive yielding an increase in price, or negative yielding a decrease in price.
-* Uses familiar WooCommerce bulk edit actions “Set regular price” and “Set sale price”.
+* Uses familiar WooCommerce bulk edit actions `Set regular price` and `Set sale price`.
 * Puts the price increase (or decrease) in the options drop-down box alongside of the terms so customers can make informed decisions.
 * Writes a breakdown of the price modifications in the variation description so the itemization is visible to the customer.
 
