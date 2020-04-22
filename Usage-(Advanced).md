@@ -48,8 +48,10 @@ The options with markups will not automatically rename themselves. You must Upda
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80042347-5e5f9400-84c4-11ea-89a6-53bda8d9b23a.png"><img src="https://user-images.githubusercontent.com/14809884/80042347-5e5f9400-84c4-11ea-89a6-53bda8d9b23a.png" width=48%></a>  
 _(Click to enlarge, use [Back] to return)._  
 
-
+Now, provided your theme or plugin displays the option name when the cursor hovers over it, the markup will appear on the product page, even though the drop-box selector has been replaced.
 
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80042360-661f3880-84c4-11ea-84e7-3166aab73e7a.png"><img src="https://user-images.githubusercontent.com/14809884/80042360-661f3880-84c4-11ea-84e7-3166aab73e7a.png" width=48%></a>
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80042365-68819280-84c4-11ea-8820-8ba74710dd9d.png"><img src="https://user-images.githubusercontent.com/14809884/80042365-68819280-84c4-11ea-8820-8ba74710dd9d.png" width=48%></a>  
 _(Click to enlarge, use [Back] to return)._  
+
+_**Note:**_ Since this feature renames each option of an attribute, irrespective of the products that the attributes are used on, it cannot calculate the cost of the markup. For instance, if Blue is 2% more, which would be $0.60 for a $29.95 item. With this feature turned off, the drop-down box will read `Blue (+$0.60)`. But with this feature turned on, you will see `Blue (Add 2%)`.
