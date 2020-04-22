@@ -5,7 +5,7 @@ Note: These instructions assume you have already read the [basic Usage](usage/) 
 ### Table of Contents
 [Changing the style of the markup](#changing-the-style-of-the-markup)  
 [Putting the markup in the attribute name](#putting-the-markup-in-the-attribute-name)  
-
+    [Tell markup by attribute to add the markup to the option name](#tell-markup-by-attribute-to-add-the-markup-to-the-option-name)  
 ## Changing the style of the markup
 
 Because the markup description is bracketed in `<span>` tags, CSS can be used to modify its appearance on the product page. Simply modify the id “#mbainfo”.
