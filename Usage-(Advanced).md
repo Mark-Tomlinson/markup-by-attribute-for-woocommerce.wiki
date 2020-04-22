@@ -28,16 +28,20 @@ _(Click to enlarge, use [Back] to return)._
 
 You may want to use a theme or plugin that changes the way certain options are displayed. For instance, you may have a theme that allows you to change your color option to actual color samples. Markup by Attribute works with these themes, but you will lose the markup that appears next to the option in the option drop-down selector. The setting `Add markup to name?` allows you to still display the markup as long as your theme or plugin shows the name of the option when a cursor hovers over it.
 
+### Tell Markup by Attribute to add the markup to the option name
+
+The checkbox `Add Markup to Name?` is found near the bottom of the Add new attribute page. You can select it when creating a new attribute, if you know that you will need it.
+
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80041455-222b3400-84c2-11ea-84f1-f092bb445bae.png"><img src="https://user-images.githubusercontent.com/14809884/80041455-222b3400-84c2-11ea-84f1-f092bb445bae.png" width=48%></a>  
 _(Click to enlarge, use [Back] to return)._  
 
-
+Or, you can edit the attribute later and check it off if you discover it is necessary. Note that to edit an attribute, you must select [Edit] under the attribute name.
 
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80041394-ff991b00-84c1-11ea-935d-369c952c0e38.png"><img src="https://user-images.githubusercontent.com/14809884/80041394-ff991b00-84c1-11ea-935d-369c952c0e38.png" width=48%></a>
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80041398-01fb7500-84c2-11ea-82b6-cfc921eb955a.png"><img src="https://user-images.githubusercontent.com/14809884/80041398-01fb7500-84c2-11ea-82b6-cfc921eb955a.png" width=48%></a>  
 _(Click to enlarge, use [Back] to return)._  
 
-
+### Updating the option names
 
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80042347-5e5f9400-84c4-11ea-89a6-53bda8d9b23a.png"><img src="https://user-images.githubusercontent.com/14809884/80042347-5e5f9400-84c4-11ea-89a6-53bda8d9b23a.png" width=48%></a>  
 _(Click to enlarge, use [Back] to return)._  
