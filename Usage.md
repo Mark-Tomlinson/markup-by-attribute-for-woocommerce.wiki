@@ -11,7 +11,7 @@ Set up a few variable products to get the hang of it. Then come back here.  We'l
 1.  **While creating new global attribute terms or editing existing ones, add the markup.**
     * If the option needs a markup, put the amount of the markup in the term’s Markup field on either the `Add new attribute` panel or the `Edit attribute` panel.
     * Examples of valid values include: ‘-5’, ‘5.95’, ‘+5.678’, ‘7.5%’, and ‘-12%’.
-    * Screenshots:  
+    * Screenshots: (Click to enlarge, use [Back] to return).  
 <a target="_blank" rel="noopener noreferrer" href="https://user-images.githubusercontent.com/14809884/80022112-3448aa80-84a1-11ea-8920-acfcb2aa2810.png"><img src="https://user-images.githubusercontent.com/14809884/80022112-3448aa80-84a1-11ea-8920-acfcb2aa2810.png" width=48%></a>
 <a target="_blank" rel="noopener noreferrer" href="https://user-images.githubusercontent.com/14809884/80022655-00ba5000-84a2-11ea-9ff2-e44a462276e1.png"><img src="https://user-images.githubusercontent.com/14809884/80022655-00ba5000-84a2-11ea-9ff2-e44a462276e1.png" width=48%></a>  
 1.  **Create product variations as you normally would.**
