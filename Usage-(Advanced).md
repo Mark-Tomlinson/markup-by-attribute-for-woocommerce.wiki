@@ -2,6 +2,9 @@
 
 Note: These instructions assume you have already read the [basic Usage](usage/) instructions, and are familiar with Markup by Attribute's features.
 
+### Table of Contents
+
+
 ## Changing the style of the markup
 
 Because the markup description is bracketed in `<span>` tags, CSS can be used to modify its appearance on the product page. Simply modify the id “#mbainfo”.
