@@ -28,6 +28,11 @@ _(Click to enlarge, use [Back] to return)._
 
 You may want to use a theme or plugin that changes the way certain options are displayed. For instance, you may have a theme that allows you to change your color option to actual color samples. Markup by Attribute works with these themes, but you will lose the markup that appears next to the option in the option drop-down selector. The setting `Add markup to name?` allows you to still display the markup as long as your theme or plugin shows the name of the option when a cursor hovers over it.
 
-<a target="_blank" href="https://user-images.githubusercontent.com/14809884/80022112-3448aa80-84a1-11ea-8920-acfcb2aa2810.png"><img src="https://user-images.githubusercontent.com/14809884/80022112-3448aa80-84a1-11ea-8920-acfcb2aa2810.png" width=48%></a>
-<a target="_blank" href="https://user-images.githubusercontent.com/14809884/80022655-00ba5000-84a2-11ea-9ff2-e44a462276e1.png"><img src="https://user-images.githubusercontent.com/14809884/80022655-00ba5000-84a2-11ea-9ff2-e44a462276e1.png" width=48%></a>  
+<a target="_blank" href="https://user-images.githubusercontent.com/14809884/80041455-222b3400-84c2-11ea-84f1-f092bb445bae.png"><img src="https://user-images.githubusercontent.com/14809884/80041455-222b3400-84c2-11ea-84f1-f092bb445bae.png" width=48%></a>  
+_(Click to enlarge, use [Back] to return)._  
+
+
+
+<a target="_blank" href="https://user-images.githubusercontent.com/14809884/80041394-ff991b00-84c1-11ea-935d-369c952c0e38.png"><img src="https://user-images.githubusercontent.com/14809884/80041394-ff991b00-84c1-11ea-935d-369c952c0e38.png" width=48%></a>
+<a target="_blank" href="https://user-images.githubusercontent.com/14809884/80041398-01fb7500-84c2-11ea-82b6-cfc921eb955a.png"><img src="https://user-images.githubusercontent.com/14809884/80041398-01fb7500-84c2-11ea-82b6-cfc921eb955a.png" width=48%></a>  
 _(Click to enlarge, use [Back] to return)._  
