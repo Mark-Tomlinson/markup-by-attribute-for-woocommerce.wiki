@@ -9,14 +9,14 @@ Set up a few variable products to get the hang of it. Then come back here.  We'l
 
 1.  **While creating new global attribute terms or editing existing ones, add the markup.**
     * If the option needs a markup, put the amount of the markup in the term’s Markup field on either the `Add new attribute` panel or the `Edit attribute` panel.  
-#### (Click to enlarge, use [Back] to return).  
+_(Click to enlarge, use [Back] to return)._  
 <a target="_blank" rel="noopener noreferrer" href="https://user-images.githubusercontent.com/14809884/80022112-3448aa80-84a1-11ea-8920-acfcb2aa2810.png"><img src="https://user-images.githubusercontent.com/14809884/80022112-3448aa80-84a1-11ea-8920-acfcb2aa2810.png" width=48%></a>
 <a target="_blank" rel="noopener noreferrer" href="https://user-images.githubusercontent.com/14809884/80022655-00ba5000-84a2-11ea-9ff2-e44a462276e1.png"><img src="https://user-images.githubusercontent.com/14809884/80022655-00ba5000-84a2-11ea-9ff2-e44a462276e1.png" width=48%></a>  
     * Examples of valid values include: ‘-5’, ‘5.95’, ‘+5.678’, ‘7.5%’, and ‘-12%’.
 1.  **Create product variations as you normally would.**
     * Markup by Attribute requires variable products because it changes the price of each variation.
     * Using `Create variations from all attributes` is the easiest way to ensure you have all combinations.  
- (Click to enlarge, use [Back] to return)  
+_(Click to enlarge, use [Back] to return)._  
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80020188-3bba8480-849e-11ea-9ad3-1696c8168b7f.png"><img src="https://user-images.githubusercontent.com/14809884/80020188-3bba8480-849e-11ea-9ad3-1696c8168b7f.png" width=48%></a>
     * _TIP:_ Do not have a variation with “Any” in an attribute with a markup because WooCommerce will choose the “Any” variation regardless of others that may exist. (So if XX-Large is 5% more, you cannot have one variation for “XX-Large” and another for “Any size” to cover the rest because WooCommerce assumes Any includes XX-Large.)
 1.  **Use the `Set regular price` and `Set sale price` bulk edit functions as you normally would.**  (_NOTE: If you’ve already set the prices before installing Markup by Attribute, you will need to do it again to apply the markup_).
