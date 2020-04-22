@@ -14,12 +14,13 @@ Subtract $1.00 for X-Small
 </span>
 ```
 
+We're going to change the descriptive text on the product page by adding the following to either the site's CSS or the `Additional CSS` in the `Customize` panel in the WordPress dashboard.  
 ```
 #mbainfo {
    color: salmon;
 }
 ```
-
+The result will be salmon colored text on the product's page.  
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80030571-028a1080-84ae-11ea-8603-60f1c8d7518b.png"><img src="https://user-images.githubusercontent.com/14809884/80030571-028a1080-84ae-11ea-8603-60f1c8d7518b.png" width=48%></a>  
 _(Click to enlarge, use [Back] to return)._  
 
