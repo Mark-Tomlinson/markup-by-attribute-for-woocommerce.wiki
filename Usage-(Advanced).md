@@ -54,4 +54,4 @@ Now, provided your theme or plugin displays the option name when the cursor hove
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80042365-68819280-84c4-11ea-8820-8ba74710dd9d.png"><img src="https://user-images.githubusercontent.com/14809884/80042365-68819280-84c4-11ea-8820-8ba74710dd9d.png" width=48%></a>  
 _(Click to enlarge, use [Back] to return)._  
 
-_**Note:**_ Since this feature renames each option of an attribute, irrespective of the products that the attributes are used on, it cannot calculate the cost of the markup. For instance, if Blue is 2% more, which would be $0.60 for a $29.95 item. With this feature turned off, the drop-down box will read `Blue (+$0.60)`. But with this feature turned on, you will see `Blue (Add 2%)`.
+_**Note:**_ Since this feature renames each option of an attribute, irrespective of the products that the attributes are used on, it cannot calculate the cost of the markup. For instance, assume that Blue is 2% more, which would be $0.60 for a $29.95 item. With this feature turned off, the drop-down box will read `Blue (+$0.60)`. But with this feature turned on, you will see `Blue (Add 2%)`.
