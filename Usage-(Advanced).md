@@ -1,6 +1,24 @@
-Basic usage instructions are on the [Usage](usage/) page.
 # Advanced usage for Markup by Attribute  
 
+Note: These instructions assume you have already read the [basic Usage](usage/) instructions, and are familiar with Markup by Attribute's features.
+
+## Changing the style of the markup
+
+Because the markup description is bracketed in `<span>` tags, CSS can be used to modify its appearance on the product page. Simply modify the id “#mbainfo”.
+
+Notice that after using the `Set regular prices` function, product variations affected by a markup will have something like the following in the description.
+```
+<span id="mbainfo">Product price $39.95
+Add $2.00 for Blue
+Subtract $1.00 for X-Small
+</span>
+```
+
+```
+#mbainfo {
+   color: salmon;
+}
+```
 
 
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80022112-3448aa80-84a1-11ea-8920-acfcb2aa2810.png"><img src="https://user-images.githubusercontent.com/14809884/80022112-3448aa80-84a1-11ea-8920-acfcb2aa2810.png" width=48%></a>
