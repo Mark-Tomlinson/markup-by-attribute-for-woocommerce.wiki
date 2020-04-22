@@ -1,5 +1,5 @@
-Markup by Attribute's settings can be found on the `WooCommerce` => `Settings` page, `Products` tab.
-<div style="text-align:center;"><img src="https://user-images.githubusercontent.com/14809884/80020320-6f95aa00-849e-11ea-8e44-0303078ae464.png" width=90%></div>
+Markup by Attribute's settings can be found on the `WooCommerce` → `Settings` page, `Products` tab.
+<img src="https://user-images.githubusercontent.com/14809884/80020320-6f95aa00-849e-11ea-8e44-0303078ae464.png" width=90%>
 ### Option Drop-down Behavior
 Should Markup-by-Attribute add the markup to the options drop-down box, and should the currency symbol be displayed?
 * Do NOT show the markup in the options drop-down box.
@@ -76,4 +76,4 @@ With **Round Markup** set on, $2.25 becomes $2.00.  When subtracted from $44.95,
 > $42.95 
 
 ### Variation Max
-Use Cautiously: WooCommerce limits the number of linked variations you can create at a time to 50 to prevent server overload. To create more, you can run 'Create variations from all attributes' again, but this creates variations out of order. If you will have more than 50 variations of a product AND the order in the admin console is important, then set this number higher. _(Default: 50)_
+Use Cautiously: WooCommerce limits the number of linked variations you can create at a time to 50 to prevent server overload. To create more, you can run 'Create variations from all attributes' again, but this creates variations out of order. If you have more than 50 variations of a product AND the order in the admin console is important, then set this number higher. _(Default: 50)_
