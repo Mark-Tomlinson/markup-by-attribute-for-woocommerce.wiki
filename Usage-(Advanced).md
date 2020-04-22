@@ -43,6 +43,8 @@ _(Click to enlarge, use [Back] to return)._
 
 ### Updating the option names
 
+The options with markups will not automatically rename themselves. You must Update them. If you are adding the markups for the first time, the markup will be added to the option name. However, if you have already added the markup, you must go back into the options and select [Update].
+
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80042347-5e5f9400-84c4-11ea-89a6-53bda8d9b23a.png"><img src="https://user-images.githubusercontent.com/14809884/80042347-5e5f9400-84c4-11ea-89a6-53bda8d9b23a.png" width=48%></a>  
 _(Click to enlarge, use [Back] to return)._  
 
