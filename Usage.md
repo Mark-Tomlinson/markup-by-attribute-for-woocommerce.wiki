@@ -4,12 +4,14 @@ _**NOTE:**_ These instructions assume you are familiar with WooCommerce global P
 
 _**NOTE:**_ These instructions assume you are familiar with WooCommerce Product Variations. If not, you may want to review the WooCommerce documentation on [Variable Products](https://docs.woocommerce.com/document/variable-product/).  
 
-## Table of Contents
-[Three Easy Steps](#three-easy-steps)
-[1) While creating new global attribute terms or editing existing ones add the markup.](#1-while-creating-new-global-attribute-terms-or-editing-existing-ones-add-the-markup)
-Set up a few variable products to get the hang of it. Then come back here.  We'll wait.
-[2) Create product variations as you normally would.]()
-[3) Use the `Set regular price` and `Set sale price` bulk edit functions as you normally would.]()
+Set up a few variable products to get the hang of it. Then come back here.  We'll wait.  
+
+## Table of Contents  
+[Three Easy Steps](#three-easy-steps)  
+[1) While creating new global attribute terms or editing existing ones add the markup.](#1-while-creating-new-global-attribute-terms-or-editing-existing-ones-add-the-markup)  
+[2) Create product variations as you normally would.]()  
+[3) Use the `Set regular price` and `Set sale price` bulk edit functions as you normally would.]()  
+
 ## Three Easy Steps
 
 ### 1) While creating new global attribute terms or editing existing ones, add the markup.
