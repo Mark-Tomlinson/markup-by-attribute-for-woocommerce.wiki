@@ -26,7 +26,7 @@ We're going to change the descriptive text on the product page by adding the fol
 }
 ```
 The result will be salmon colored text on the product's page.  
-<a target="_blank" href="https://user-images.githubusercontent.com/14809884/80030571-028a1080-84ae-11ea-8603-60f1c8d7518b.png"><img src="https://user-images.githubusercontent.com/14809884/80030571-028a1080-84ae-11ea-8603-60f1c8d7518b.png" width=48%></a>  
+<a target="_blank" href="http://plugins.svn.wordpress.org/markup-by-attribute-for-woocommerce/assets/wiki/CSS-Salmon_Text.png"><img src="http://plugins.svn.wordpress.org/markup-by-attribute-for-woocommerce/assets/wiki/CSS-Salmon_Text.png" width=48%></a>  
 _(Click to enlarge, use [Back] to return)._  
 
 ## Putting the markup in the attribute name
