@@ -5,13 +5,13 @@ _**NOTE:**_ These instructions assume you are familiar with WooCommerce global P
 _**NOTE:**_ These instructions assume you are familiar with WooCommerce Product Variations. If not, you may want to review the WooCommerce documentation on [Variable Products](https://docs.woocommerce.com/document/variable-product/).  
 
 ## Table of Contents
-
+[Three Easy Steps](#three-easy-steps)
 
 Set up a few variable products to get the hang of it. Then come back here.  We'll wait.
 
 ## Three Easy Steps
 
-1.  **While creating new global attribute terms or editing existing ones, add the markup.**
+### 1.  **While creating new global attribute terms or editing existing ones, add the markup.**
     * If the option needs a markup, put the amount of the markup in the term’s Markup field on either the `Add new attribute` panel or the `Edit attribute` panel.  
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80022112-3448aa80-84a1-11ea-8920-acfcb2aa2810.png"><img src="https://user-images.githubusercontent.com/14809884/80022112-3448aa80-84a1-11ea-8920-acfcb2aa2810.png" width=48%></a>
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80022655-00ba5000-84a2-11ea-9ff2-e44a462276e1.png"><img src="https://user-images.githubusercontent.com/14809884/80022655-00ba5000-84a2-11ea-9ff2-e44a462276e1.png" width=48%></a>  
