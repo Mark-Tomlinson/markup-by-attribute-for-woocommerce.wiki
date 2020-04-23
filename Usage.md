@@ -8,9 +8,9 @@ Set up a few variable products to get the hang of it. Then come back here.  We'l
 
 ## Table of Contents  
 [Three Easy Steps](#three-easy-steps)  
-[1) While creating new global attribute terms or editing existing ones add the markup.](#1-while-creating-new-global-attribute-terms-or-editing-existing-ones-add-the-markup)  
-[2) Create product variations as you normally would.]()  
-[3) Use the `Set regular price` and `Set sale price` bulk edit functions as you normally would.]()  
+  1. [While creating new global attribute terms or editing existing ones add the markup.](#1-while-creating-new-global-attribute-terms-or-editing-existing-ones-add-the-markup)  
+  1. [Create product variations as you normally would.](#2-create-product-variations-as-you-normally-would)  
+  1. [Use the `Set regular price` and `Set sale price` bulk edit functions as you normally would.]()  
 
 ## Three Easy Steps
 
