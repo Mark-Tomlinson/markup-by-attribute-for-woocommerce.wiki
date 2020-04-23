@@ -38,6 +38,6 @@ _(Click to enlarge, use [Back] to return)._
 Product Price 18.95
 Add 2.00 for Logo
 ```
-* _NOTE:_ If you’ve already set the prices before installing Markup by Attribute, you will need to do it again to apply the markup.
-* _TIP_: If you change the markup later, repeat this step to recalculate the markup for this product. Or do not repeat the step to leave the previous markups unchanged.
-* _TIP_: Always set the regular price before setting a sale price. Percentage markups are calculated on the regular price, so they cannot be applied to a sale price if the regular price has not been set.
+* _**NOTE:**_ If you’ve already set the prices before installing Markup by Attribute, you will need to do it again to apply the markup.
+* _**TIP:**_ If you change the markup later, repeat this step to recalculate the markup for this product. Or do not repeat the step to leave the previous markups unchanged.
+* _**TIP:**_ Always set the regular price before setting a sale price. Percentage markups are calculated on the regular price, so they cannot be applied to a sale price if the regular price has not been set.
