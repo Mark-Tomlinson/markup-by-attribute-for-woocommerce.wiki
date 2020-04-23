@@ -7,14 +7,14 @@ _**NOTE:**_ These instructions assume you are familiar with WooCommerce Product 
 Set up a few variable products to get the hang of it. Then come back here.  We'll wait.  
 
 [Three Easy Steps](#three-easy-steps)  
-  1. [While creating new global attribute terms or editing existing ones, add the markup.](#1-while-creating-new-global-attribute-terms-or-editing-existing-ones-add-the-markup)  
+  1. [While creating new global attribute options or editing existing ones, add the markup.](#1-while-creating-new-global-attribute-options-or-editing-existing-ones-add-the-markup)  
   1. [Create product variations as you normally would.](#2-create-product-variations-as-you-normally-would)  
   1. [Use the `Set regular price` and `Set sale price` bulk edit functions as you normally would.](#3-use-the-set-regular-price-and-set-sale-price-bulk-edit-functions-as-you-normally-would)  
 
 ## Three Easy Steps
-
-### 1. While creating new global attribute terms or editing existing ones, add the markup.
-* If the option needs a markup, put the amount of the markup in the term’s Markup field on either the `Add new attribute` panel or the `Edit attribute` panel.  
+option
+### 1. While creating new global attribute options or editing existing ones, add the markup.
+* If the option needs a markup, put the amount of the markup in the option's Markup field on either the `Add new attribute` panel or the `Edit attribute` panel.  
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80022112-3448aa80-84a1-11ea-8920-acfcb2aa2810.png"><img src="https://user-images.githubusercontent.com/14809884/80022112-3448aa80-84a1-11ea-8920-acfcb2aa2810.png" width=45%></a>
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80022655-00ba5000-84a2-11ea-9ff2-e44a462276e1.png"><img src="https://user-images.githubusercontent.com/14809884/80022655-00ba5000-84a2-11ea-9ff2-e44a462276e1.png" width=45%></a>  
 _(Click to enlarge, use [Back] to return)._  
@@ -32,7 +32,7 @@ _(Click to enlarge, use [Back] to return)._
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80019482-33157e80-849d-11ea-9a92-f3f8aea2dfe4.png"><img src="https://user-images.githubusercontent.com/14809884/80019482-33157e80-849d-11ea-9a92-f3f8aea2dfe4.png" width=48%></a>
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80020276-5987e980-849e-11ea-8fbd-39609a56a411.png"><img src="https://user-images.githubusercontent.com/14809884/80020276-5987e980-849e-11ea-8fbd-39609a56a411.png" width=48%></a>  
 _(Click to enlarge, use [Back] to return)._  
-* The markup will be applied to the price according to the attribute terms associated with the variation.
+* The markup will be applied to the price according to the attribute options associated with the variation.
 * A description of the markup will be added to the variation description.
 ```
 Product Price 18.95
