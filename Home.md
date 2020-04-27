@@ -1,4 +1,4 @@
-## Welcome to the Markup by Attribute for WooCommerce Wiki!
+## Welcome to the Markup by Attribute for WooCommerce Wiki
 
 ### Varying Prices on Product Variations is Tedious and Error-Prone
 
