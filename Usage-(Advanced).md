@@ -46,11 +46,11 @@ Or, you can edit the attribute later and check it off if you discover it is nece
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80041398-01fb7500-84c2-11ea-82b6-cfc921eb955a.png"><img src="https://user-images.githubusercontent.com/14809884/80041398-01fb7500-84c2-11ea-82b6-cfc921eb955a.png" width=45%></a>  
 _(Click to enlarge, use [Back] to return)._  
 
-### Updating the option names
+### Updating the option names ###
 
 The options with markups will not automatically rename themselves. You must update them. If you are adding the markups for the first time, the markup will be added to the option name. However, if you have already added the markup, you must go back into the options and select [Update].
 
-<a target="_blank" href="https://user-images.githubusercontent.com/14809884/80042347-5e5f9400-84c4-11ea-89a6-53bda8d9b23a.png"><img src="https://user-images.githubusercontent.com/14809884/80042347-5e5f9400-84c4-11ea-89a6-53bda8d9b23a.png" width=45%></a>  
+<a target="_blank" href="https://user-images.githubusercontent.com/14809884/147789887-1ce360c6-b171-4ee6-82c5-bdc9612da98d.png"><img src="https://user-images.githubusercontent.com/14809884/147789887-1ce360c6-b171-4ee6-82c5-bdc9612da98d.png" width=45%></a>  
 _(Click to enlarge, use [Back] to return)._  
 
 Now, provided your theme or plugin displays the option name when the cursor hovers over it, the markup will appear on the product page, even though the drop-box selector has been replaced.
