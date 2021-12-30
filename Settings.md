@@ -64,7 +64,16 @@ When Markup by Attribute calculates a percentage markup for a product, it uses t
 > Product price $44.95  
 > Subtract $2.25 for X-Small  
 > 
-> <strike>$42.70</strike> **$37.70**
+> <strike>$42.70</strike>  **$37.70**
+
+But, you may want the markdown calculated on the sale price instead of the regular price. If you select the Sale Price Markup option, the 5% markdown above will be calculated on the $39.95 USD sale price, rather than the $44.95 USD regular price. The resulting markdown will be $2.00 USD instead of $2.25 USD.
+
+> Product price $44.95  
+> Subtract $2.25 for X-Small  
+> 
+> <strike>$42.70</strike>  **$37.95**
+
+Notice, however, that the variation description contains _regular price_ information. The $2.00 USD markdown is reflected _only_ in the sale price. Since the customer does not know how the markdown was calculated, this could become problematic. _Use with caution._
 
 ### Round Markup
 Some stores want prices with specific numbers below the decimal place (such as xx.00 or xx.95). Rounding percentage markups will keep the value below the decimal.
