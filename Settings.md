@@ -1,5 +1,5 @@
 Markup by Attribute's settings can be found on the `WooCommerce` → `Settings` page, `Products` tab.
-<img src="https://user-images.githubusercontent.com/14809884/80020320-6f95aa00-849e-11ea-8e44-0303078ae464.png" width=90%>
+<img src="https://user-images.githubusercontent.com/14809884/147783403-dd3950a3-d734-469e-9c28-e0aa33382136.png" width=90%>
 ### Option Drop-down Behavior
 Should Markup-by-Attribute add the markup to the options drop-down box, and should the currency symbol be displayed?
 * Do NOT show the markup in the options drop-down box.
@@ -45,14 +45,14 @@ If `Overwrite` is chosen, the description would look something like the followin
 > Add $5.00 for Logo  
 > </span>  
 
-If `Add pricing information` is chosen, the description would look something like the following after the prices are set.
+If `Add pricing information` is selected, the description would look something like the following after the prices are set.
 
 > Aenean ultricies mi vitae est. Mauris placerat eleifend Leo.  
 > <span id="mbainfo">Product price $39.95  
 > Add $5.00 for Logo  
 > </span>  
 
-If `Do not add pricing information` is chosen, the description will remain untouched.
+And, if `Do not add pricing information` is selected, the description will remain untouched.
 
 > Aenean ultricies mi vitae est. Mauris placerat eleifend Leo.
 
