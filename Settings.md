@@ -97,14 +97,14 @@ When Markup by Attribute calculates a percentage markup for a product, it uses t
 > 
 > <strike>$42.70</strike>  **$37.70**  
 
-But, you may want the markdown calculated on the sale price instead of the regular price. If you select the Sale Price Markup option, the 5% markdown above will be calculated on the $39.95 USD sale price, rather than the $44.95 USD regular price. The resulting markdown will be $2.00 USD instead of $2.25 USD.
+But, you may want the markdown calculated on the sale price instead of the regular price. If you select the Sale Price Markup option, the 5% markdown above will be calculated on the $39.95 USD sale price, rather than the $44.95 USD regular price. The resulting markdown will be $2.00 instead of $2.25.
 
 > Product price $44.95  
 > Subtract $2.25 for X-Small  
 > 
 > <strike>$42.70</strike>  **$37.95**  
 
-Notice that the variation description contains _regular price_ information. The $2.00 USD markdown is reflected _only_ in the sale price. Since the customer does not know how the markdown or sale price were calculated, this could become confusing for customers that reverse engineer the sale price.
+Notice that the variation description contains _regular price_ information. The $2.00 markdown is reflected _only_ in the sale price. Since the customer does not know how the markdown or sale price were calculated, this could become confusing for customers that try to reverse engineer the sale price.
 
 Note, also, this setting has no effect on fixed price markups. For instance, If Sale Price Markup is selected and a $5.00 USD logo is added, the X-Small shirt above would result in a $47.70 USD regular price and a $42.95 USD final sale price.
 
