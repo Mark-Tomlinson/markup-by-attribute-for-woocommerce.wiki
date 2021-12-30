@@ -16,7 +16,7 @@ option
 ### 1. While creating new global attribute options or editing existing ones, add the markup.
 * If the option needs a markup, put the amount of the markup in the option's Markup field on either the `Add new attribute` panel or the `Edit attribute` panel.  
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/147789831-ac904620-dcb5-4764-9437-3563657d0830.png"><img src="https://user-images.githubusercontent.com/14809884/147789831-ac904620-dcb5-4764-9437-3563657d0830.png" width=45%></a>
-<a target="_blank" href="https://user-images.githubusercontent.com/14809884/80022655-00ba5000-84a2-11ea-9ff2-e44a462276e1.png"><img src="https://user-images.githubusercontent.com/14809884/80022655-00ba5000-84a2-11ea-9ff2-e44a462276e1.png" width=45%></a>  
+<a target="_blank" href="https://user-images.githubusercontent.com/14809884/147789846-384d72cb-d794-4df7-980f-5be84d3f4b9c.png"><img src="https://user-images.githubusercontent.com/14809884/147789846-384d72cb-d794-4df7-980f-5be84d3f4b9c.png" width=45%></a>  
 _(Click to enlarge, use [Back] to return)._  ****
 * Examples of valid values include: ‘-5’, ‘5.95’, ‘+5.678’, ‘7.5%’, and ‘-12%’.
 
