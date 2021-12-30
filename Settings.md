@@ -69,7 +69,7 @@ _Since the variation description is changed when the regular price of a product 
 ### Hide Base Price ###
 Do NOT show the base price in the product description.
 
-With this option OFF (the default), the variation description will look like this in your shop.
+With this option OFF (the default), the variation description will look similar to this in your shop.
 
 > Product price $44.95  
 > Subtract $2.25 for X-Small  
@@ -84,7 +84,7 @@ With this option ON, the variation description will not include the product's ba
 > 
 > $47.70  
 
-_This setting affects products individually and takes effect when you recalculate the regular price for the product. (Default: off)_
+_This setting affects products individually and takes effect when you recalculate the regular price for the product. (Default: OFF)_
 
 ## Markup Calculation ##
 ### Sale Price Markup
@@ -104,7 +104,7 @@ But, you may want the markdown calculated on the sale price instead of the regul
 > 
 > <strike>$42.70</strike>  **$37.95**  
 
-Notice that the variation description contains _regular price_ information. The $2.00 USD markdown is reflected _only_ in the sale price. Since the customer does not know how the markdown or sale price were calculated, this could become confusing for some.
+Notice that the variation description contains _regular price_ information. The $2.00 USD markdown is reflected _only_ in the sale price. Since the customer does not know how the markdown or sale price were calculated, this could become confusing for customers that reverse engineer the sale price.
 
 Note, also, this setting has no effect on fixed price markups. For instance, If Sale Price Markup is selected and a $5.00 USD logo is added, the X-Small shirt above would result in a $47.70 USD regular price and a $42.95 USD final sale price.
 
@@ -114,7 +114,7 @@ Note, also, this setting has no effect on fixed price markups. For instance, If 
 > 
 > <strike>$47.70</strike>  **$42.95**  
 
-_This setting affects products individually and takes effect when you recalculate the sale price for the product. (Default: off)_
+_This setting affects products individually and takes effect when you recalculate the sale price for the product. (Default: OFF)_
 
 ### Round Markup
 Some stores want prices with specific numbers below the decimal place (such as xx.00 or xx.95). Rounding percentage markups will keep the value below the decimal.
@@ -126,14 +126,14 @@ Assume it is essential to you that all prices end in '95'. You have a product th
 > 
 > $42.70 
 
-With **Round Markup** set on, $2.25 becomes $2.00.  When subtracted from $44.95, the final price is $42.95 USD. Therefore, the '95' after the decimal point is retained.
+With **Round Markup** set ON, $2.25 becomes $2.00.  When subtracted from $44.95, the final price is $42.95 USD. Therefore, the '95' after the decimal point is retained.
 
 > Product price $44.95  
 > Subtract $2.00 for X-Small  
 > 
 > $42.95 
 
-_This setting affects products individually and takes effect when you recalculate the sale price for the product. (Default: off)_
+_This setting affects products individually and takes effect when you recalculate the sale price for the product. (Default: OFF)_
 
 ## Other ##
 ### Variation Max
