@@ -1,15 +1,15 @@
-# Advanced usage for Markup by Attribute  
+# Advanced usage for Markup-by-Attribute  
 
-Note: These instructions assume you have already read the [basic Usage](usage/) instructions, and are familiar with Markup by Attribute's features.
+Note: These instructions assume you have already read the [basic Usage](usage/) instructions, and are familiar with Markup-by-Attribute's features.
 
 ### Table of Contents
 * [Changing the style of the markup](#changing-the-style-of-the-markup)
 * [Putting the markup in the attribute name](#putting-the-markup-in-the-attribute-name)  
-  * [Tell markup by attribute to add the markup to the option name](#tell-markup-by-attribute-to-add-the-markup-to-the-option-name)  
+  * [Tell Markup-by-Attribute to add the markup to the option name](#tell-markup-by-attribute-to-add-the-markup-to-the-option-name)  
   * [Updating the option names](#updating-the-option-names)
 ## Changing the style of the markup
 
-Because the markup description is bracketed in `<span>` tags, CSS can be used to modify its appearance on the product page. Simply modify the id “#mbainfo”.
+Because the markup description is bracketed in `<span>` tags, CSS can be used to modify its appearance on the product page. Simply modify the ID “#mbainfo”.
 
 Notice that after using the `Set regular prices` function, product variations affected by a markup will have something like the following in the description.
 ```
@@ -31,9 +31,9 @@ _(Click to enlarge, use [Back] to return)._
 
 ## Putting the markup in the attribute name
 
-You may want to use a theme or plugin that changes the way certain options are displayed. For instance, you may have a theme that allows you to change your color option to actual color samples. Markup by Attribute works with these themes, but you will lose the markup that appears next to the option in the option drop-down selector. The setting `Add markup to name?` allows you to still display the markup as long as your theme or plugin shows the name of the option when a cursor hovers over it.
+You may want to use a theme or plugin that changes the way certain options are displayed. For instance, you may have a theme that allows you to change your color option to actual color samples. Markup-by-Attribute works with these themes, but you will lose the markup that appears next to the option in the option drop-down selector. The setting `Add markup to name?` allows you to still display the markup as long as your theme or plugin shows the name of the option when a cursor hovers over it.
 
-### Tell Markup by Attribute to add the markup to the option name
+### Tell Markup-by-Attribute to add the markup to the option name
 
 The checkbox `Add Markup to Name?` is found near the bottom of the Add new attribute page. You can select it when creating a new attribute, if you know that you will need it.
 
@@ -48,7 +48,7 @@ _(Click to enlarge, use [Back] to return)._
 
 ### Updating the option names
 
-The options with markups will not automatically rename themselves. You must Update them. If you are adding the markups for the first time, the markup will be added to the option name. However, if you have already added the markup, you must go back into the options and select [Update].
+The options with markups will not automatically rename themselves. You must update them. If you are adding the markups for the first time, the markup will be added to the option name. However, if you have already added the markup, you must go back into the options and select [Update].
 
 <a target="_blank" href="https://user-images.githubusercontent.com/14809884/80042347-5e5f9400-84c4-11ea-89a6-53bda8d9b23a.png"><img src="https://user-images.githubusercontent.com/14809884/80042347-5e5f9400-84c4-11ea-89a6-53bda8d9b23a.png" width=45%></a>  
 _(Click to enlarge, use [Back] to return)._  
