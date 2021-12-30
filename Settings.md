@@ -73,7 +73,7 @@ But, you may want the markdown calculated on the sale price instead of the regul
 > 
 > <strike>$42.70</strike>  **$37.95**
 
-Notice, however, that the variation description contains _regular price_ information. The $2.00 USD markdown is reflected _only_ in the sale price. Since the customer does not know how the markdown or sale price were calculated, this could become confusing for some.
+Notice that the variation description contains _regular price_ information. The $2.00 USD markdown is reflected _only_ in the sale price. Since the customer does not know how the markdown or sale price were calculated, this could become confusing for some.
 
 Note, also, this setting has no effect on fixed price markups. For instance, If Sale Price Markup is selected and a $5.00 USD logo is added, the X-Small shirt above would result in a $47.70 USD regular price and a $42.95 USD final sale price.
 
