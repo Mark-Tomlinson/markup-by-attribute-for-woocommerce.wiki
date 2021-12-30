@@ -1,5 +1,6 @@
 Markup by Attribute's settings can be found on the `WooCommerce` → `Settings` page, `Products` tab.
 <img src="https://user-images.githubusercontent.com/14809884/147783403-dd3950a3-d734-469e-9c28-e0aa33382136.png" width=98%>
+
 ## Markup Display ##
 ### Option Drop-down Behavior
 Should Markup-by-Attribute add the markup to the options drop-down box, and should the currency symbol be displayed?
@@ -9,6 +10,8 @@ Should Markup-by-Attribute add the markup to the options drop-down box, and shou
 
 This setting gives the option to not include the markup at all,
 
+> X-Small  
+> Small  
 > Medium  
 > Large  
 > X-Large  
@@ -16,19 +19,23 @@ This setting gives the option to not include the markup at all,
 
 Or display the markup with the currency symbol,
 
+> X-Small (-$2.25)  
+> Small  
 > Medium  
 > Large  
-> X-Large (+$1.23)  
-> XX-Large (+$3.45)  
+> X-Large (+$2.25)  
+> XX-Large (+$4.50)  
 
 Or without the currency symbol.
 
+> X-Small (-2.25)  
+> Small  
 > Medium  
 > Large  
-> X-Large (+1.23)  
-> XX-Large (+3.45)  
+> X-Large (+2.25)  
+> XX-Large (+4.50)  
 
-Because the product options drop-down box is generated when the product page is loaded, changes to this setting take place immediately.
+_Because the product options drop-down box is generated when the product page is loaded, changes to this setting take place immediately._
 
 ### Description Behavior
 How should Markup-by-Attribute handle adding price markup information to the variation description?
@@ -57,23 +64,45 @@ And, if `Do not add pricing information` is selected, the description will remai
 
 > Aenean ultricies mi vitae est. Mauris placerat eleifend Leo.
 
-Since the variation description is changed when the regular price of a product is updated, this setting does not have effect until new regular prices are generated. Note that changing the sale price of a product will not update the description.
+_Since the variation description is changed when the regular price of a product is updated, this setting does not have effect until new regular prices are generated. Note that changing the sale price of a product will not update the description._
+
+### Hide Base Price ###
+Do NOT show the base price in the product description.
+
+With this option OFF (the default), the variation description will look like this in your shop.
+
+> Product price $44.95  
+> Subtract $2.25 for X-Small  
+> Add $5.00 for Logo  
+> 
+> $47.70  
+
+With this option ON, the variation description will not include the product's base price.
+
+> Subtract $2.25 for X-Small  
+> Add $5.00 for Logo  
+> 
+> $47.70  
+
+_This setting affects products individually and takes effect when you recalculate the regular price for the product. (Default: off)_
 
 ## Markup Calculation ##
 ### Sale Price Markup
+Should Markup-by-Attribute calculate percentage markups on sale prices?
+
 When Markup by Attribute calculates a percentage markup for a product, it uses the regular price regardless of the sale price, if there is one. For instance, assume you have a product that you have priced at $44.95 USD and extra-small is marked down by 5%. The product is on sale for $39.95 USD. But, since 5% of $44.95 is $2.25, the final sale price will be $37.70 USD.
 
 > Product price $44.95  
 > Subtract $2.25 for X-Small  
 > 
-> <strike>$42.70</strike>  **$37.70**
+> <strike>$42.70</strike>  **$37.70**  
 
 But, you may want the markdown calculated on the sale price instead of the regular price. If you select the Sale Price Markup option, the 5% markdown above will be calculated on the $39.95 USD sale price, rather than the $44.95 USD regular price. The resulting markdown will be $2.00 USD instead of $2.25 USD.
 
 > Product price $44.95  
 > Subtract $2.25 for X-Small  
 > 
-> <strike>$42.70</strike>  **$37.95**
+> <strike>$42.70</strike>  **$37.95**  
 
 Notice that the variation description contains _regular price_ information. The $2.00 USD markdown is reflected _only_ in the sale price. Since the customer does not know how the markdown or sale price were calculated, this could become confusing for some.
 
@@ -83,7 +112,9 @@ Note, also, this setting has no effect on fixed price markups. For instance, If 
 > Subtract $2.25 for X-Small  
 > Add $5.00 for Logo  
 > 
-> <strike>$47.70</strike>  **$42.95**
+> <strike>$47.70</strike>  **$42.95**  
+
+_This setting affects products individually and takes effect when you recalculate the sale price for the product. (Default: off)_
 
 ### Round Markup
 Some stores want prices with specific numbers below the decimal place (such as xx.00 or xx.95). Rounding percentage markups will keep the value below the decimal.
@@ -101,6 +132,8 @@ With **Round Markup** set on, $2.25 becomes $2.00.  When subtracted from $44.95,
 > Subtract $2.00 for X-Small  
 > 
 > $42.95 
+
+_This setting affects products individually and takes effect when you recalculate the sale price for the product. (Default: off)_
 
 ## Other ##
 ### Variation Max
