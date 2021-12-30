@@ -1,5 +1,6 @@
 Markup by Attribute's settings can be found on the `WooCommerce` → `Settings` page, `Products` tab.
 <img src="https://user-images.githubusercontent.com/14809884/147783403-dd3950a3-d734-469e-9c28-e0aa33382136.png" width=98%>
+## Markup Display ##
 ### Option Drop-down Behavior
 Should Markup-by-Attribute add the markup to the options drop-down box, and should the currency symbol be displayed?
 * Do NOT show the markup in the options drop-down box.
@@ -58,6 +59,7 @@ And, if `Do not add pricing information` is selected, the description will remai
 
 Since the variation description is changed when the regular price of a product is updated, this setting does not have effect until new regular prices are generated. Note that changing the sale price of a product will not update the description.
 
+## Markup Calculation ##
 ### Sale Price Markup
 When Markup by Attribute calculates a percentage markup for a product, it uses the regular price regardless of the sale price, if there is one. For instance, assume you have a product that you have priced at $44.95 USD and extra-small is marked down by 5%. The product is on sale for $39.95 USD. But, since 5% of $44.95 is $2.25, the final sale price will be $37.70 USD.
 
@@ -100,5 +102,6 @@ With **Round Markup** set on, $2.25 becomes $2.00.  When subtracted from $44.95,
 > 
 > $42.95 
 
+## Other ##
 ### Variation Max
 Use Cautiously: WooCommerce limits the number of linked variations you can create at a time to 50 to prevent server overload. To create more, you can run 'Create variations from all attributes' again, but this creates variations out of order. If you have more than 50 variations of a product AND the order in the admin console is important, then set this number higher. _(Default: 50)_
