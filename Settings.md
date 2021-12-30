@@ -1,4 +1,4 @@
-Markup by Attribute's settings can be found on the `WooCommerce` → `Settings` page, `Products` tab.
+Markup-by-Attribute's settings can be found on the `WooCommerce` → `Settings` page, `Products` tab.
 <img src="https://user-images.githubusercontent.com/14809884/147783403-dd3950a3-d734-469e-9c28-e0aa33382136.png" width=98%>
 
 ## Markup Display ##
@@ -77,7 +77,7 @@ With this option OFF (the default), the variation description will look similar 
 > 
 > $47.70  
 
-With this option ON, the variation description will not include the product's base price.
+With **Hide Base Price** set ON, the variation description will not include the product's base price.
 
 > Subtract $2.25 for X-Small  
 > Add $5.00 for Logo  
@@ -90,14 +90,14 @@ _This setting affects products individually and takes effect when you recalculat
 ### Sale Price Markup
 Should Markup-by-Attribute calculate percentage markups on sale prices?
 
-When Markup by Attribute calculates a percentage markup for a product, it uses the regular price regardless of the sale price, if there is one. For instance, assume you have a product that you have priced at $44.95 USD and extra-small is marked down by 5%. The product is on sale for $39.95 USD. But, since 5% of $44.95 is $2.25, the final sale price will be $37.70 USD.
+When Markup-by-Attribute calculates a percentage markup for a product, it uses the regular price regardless of the sale price, if there is one. For instance, assume you have a product that you have priced at $44.95 USD and extra-small is marked down by 5%. The product is on sale for $39.95 USD. But, since 5% of $44.95 is $2.25, the final sale price will be $37.70 USD.
 
 > Product price $44.95  
 > Subtract $2.25 for X-Small  
 > 
 > <strike>$42.70</strike>  **$37.70**  
 
-But, you may want the markdown calculated on the sale price instead of the regular price. If you select the Sale Price Markup option, the 5% markdown above will be calculated on the $39.95 USD sale price, rather than the $44.95 USD regular price. The resulting markdown will be $2.00 instead of $2.25.
+But, you may want the markdown calculated on the sale price instead of the regular price. If you select the **Sale Price Markup** option, the 5% markdown above will be calculated on the $39.95 USD sale price, rather than the $44.95 USD regular price. The resulting markdown will be $2.00 instead of $2.25.
 
 > Product price $44.95  
 > Subtract $2.25 for X-Small  
