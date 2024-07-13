@@ -37,7 +37,7 @@ Or without the currency symbol.
 
 _Because the product options drop-down box is generated when the product page is loaded, changes to this setting take place immediately._
 
-### Description Behavior
+### Variation Description Behavior
 How should Markup-by-Attribute handle adding price markup information to the variation description?
 * Do not add pricing information to the description field.
 * Add pricing information to the end of the existing description. _(Default)_
@@ -136,5 +136,18 @@ With **Round Markup** set ON, $2.25 becomes $2.00.  When subtracted from $44.95,
 _This setting affects products individually and takes effect when you recalculate the sale price for the product. (Default: OFF)_
 
 ## Other ##
+### Show Attributes on Product List
+Should Markup-by-Attribute include a column on the 'All Products' page to show all attributes associated with the products? When set on, you can filter by attribute, making it easier to find products that contain attributes you may have changed.
+
+With this setting on, an additional column will appear in the All Products list. The names of the attributes associated with the product will appear in that column.
+
+> Name     SKU    Price     Catagories   Tags   Attributes      Date
+> T-shirt   -     $42.70 -   Tshirts      -     Color, Size,    Published
+>                 $52.50                        Logo            2022/09/01 at 9:04 pm
+
+> Name     SKU    Price     Catagories   Tags   Date
+> T-shirt   -     $42.70 -   Tshirts      -     Published
+>                 $52.50                        2022/09/01 at 9:04 pm
+
 ### Variation Max
 Use Cautiously: WooCommerce limits the number of linked variations you can create at a time to 50 to prevent server overload. To create more, you can run 'Create variations from all attributes' again, but this creates variations out of order. If you have more than 50 variations of a product AND the order in the admin console is important, then set this number higher. _(Default: 50)_
