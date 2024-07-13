@@ -141,13 +141,13 @@ Should Markup-by-Attribute include a column on the 'All Products' page to show a
 
 With this setting on, an additional column will appear in the All Products list. The names of the attributes associated with the product will appear in that column.
 
-> Name     SKU    Price     Catagories   Tags   Attributes      Date
-> T-shirt   -     $42.70 -   Tshirts      -     Color, Size,    Published
->                 $52.50                        Logo            2022/09/01 at 9:04 pm
+`Name     SKU    Price     Catagories   Tags   Attributes      Date`
+`T-shirt   -     2.70 -   Tshirts      -     Color, Size,    Published`
+`                2.50                        Logo            2022/09/01 at 9:04 pm`
 
-> Name     SKU    Price     Catagories   Tags   Date
-> T-shirt   -     $42.70 -   Tshirts      -     Published
->                 $52.50                        2022/09/01 at 9:04 pm
+`Name     SKU    Price     Catagories   Tags   Date`
+`T-shirt   -     2.70 -   Tshirts      -     Published`
+`                2.50                        2022/09/01 at 9:04 pm`
 
 ### Variation Max
 Use Cautiously: WooCommerce limits the number of linked variations you can create at a time to 50 to prevent server overload. To create more, you can run 'Create variations from all attributes' again, but this creates variations out of order. If you have more than 50 variations of a product AND the order in the admin console is important, then set this number higher. _(Default: 50)_
