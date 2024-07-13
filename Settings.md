@@ -145,7 +145,7 @@ With this setting on, an additional column will appear in the All Products list.
 With this setting off (the default), the additional column does not appear in the All Products list.
 ![Screenshot 2024-07-12 221452-2](https://github.com/user-attachments/assets/02bc4cbe-a823-4b36-9bf9-987f16e956df)
 
-One can also turn this setting on so it is available when needed, and control its appearance with the `Screen Options`.
+You can also turn this setting on so it is available when needed, and control its appearance with the `Screen Options`.
 ![Screenshot 2024-07-12 223721](https://github.com/user-attachments/assets/a3ab1e33-69e5-4bcc-b368-4e1c9838f323)
 
 ### Variation Max
