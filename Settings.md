@@ -140,11 +140,11 @@ _This setting affects products individually and takes effect when you recalculat
 Should Markup-by-Attribute include a column on the 'All Products' page to show all attributes associated with the products? When set on, you can filter by attribute, making it easier to find products that contain attributes you may have changed.
 
 With this setting on, an additional column will appear in the All Products list. The names of the attributes associated with the product will appear in that column.
-
-`Name     SKU    Price     Catagories   Tags   Attributes      Date`
-`T-shirt   -     2.70 -   Tshirts      -     Color, Size,    Published`
-`                2.50                        Logo            2022/09/01 at 9:04 pm`
-
+```
+Name     SKU    Price     Catagories   Tags   Attributes      Date`
+T-shirt   -     2.70 -   Tshirts      -     Color, Size,    Published`
+                2.50                        Logo            2022/09/01 at 9:04 pm`
+```
 `Name     SKU    Price     Catagories   Tags   Date`
 `T-shirt   -     2.70 -   Tshirts      -     Published`
 `                2.50                        2022/09/01 at 9:04 pm`
