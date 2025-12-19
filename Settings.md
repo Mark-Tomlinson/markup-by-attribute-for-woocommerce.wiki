@@ -1,5 +1,5 @@
 Markup-by-Attribute's settings can be found on the `WooCommerce` → `Settings` page, `Products` tab.
-![MbA_Settings](https://github.com/user-attachments/assets/74c47d5d-0c14-48cf-8972-e6d96bf0b92a)
+![MbA_Settings](images/settings-page.png)
 
 ## Markup Display ##
 ### Option Drop-down Behavior
@@ -140,13 +140,13 @@ _This setting affects products individually and takes effect when you recalculat
 Should Markup-by-Attribute include a column on the 'All Products' page to show all attributes associated with the products? When set on, you can filter by attribute, making it easier to find products that contain attributes you may have changed.
 
 With this setting on, an additional column will appear in the All Products list. The names of the attributes associated with the product will appear in that column. Clicking on the attribute name will filter the list by that attribute, making it easy to find all products that have that attribute.
-![Screenshot 2024-07-12 221452](https://github.com/user-attachments/assets/7538e886-7956-4440-bb9b-8d98ccb6fcea)
+![Attributes column on](images/attributes-column-on.png)
 
 With this setting off (the default), the additional column does not appear in the All Products list.
-![Screenshot 2024-07-12 221452-2](https://github.com/user-attachments/assets/02bc4cbe-a823-4b36-9bf9-987f16e956df)
+![Attributes column off](images/attributes-column-off.png)
 
 You can also turn this setting on so it is available when needed, and control its appearance with the `Screen Options`.
-![Screenshot 2024-07-12 223721](https://github.com/user-attachments/assets/a3ab1e33-69e5-4bcc-b368-4e1c9838f323)
+![Screen Options](images/screen-options.png)
 
 ### Variation Max
 Use Cautiously: WooCommerce limits the number of linked variations you can create at a time to 50 to prevent server overload. To create more, you can run 'Create variations from all attributes' again, but this creates variations out of order. If you have more than 50 variations of a product AND the order in the admin console is important, then set this number higher. _(Default: 50)_

@@ -1,1 +1,1 @@
-Markup by Attribute for WooCommerce @2018 Mark Tomlinson
+Markup by Attribute for WooCommerce © 2018-present Mark Tomlinson
