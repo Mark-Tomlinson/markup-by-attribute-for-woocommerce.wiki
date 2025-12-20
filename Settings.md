@@ -151,33 +151,6 @@ You can also turn this setting on so it is available when needed, and control it
 ### Variation Max
 Use Cautiously: WooCommerce limits the number of linked variations you can create at a time to 50 to prevent server overload. To create more, you can run 'Create variations from all attributes' again, but this creates variations out of order. If you have more than 50 variations of a product AND the order in the admin console is important, then set this number higher. _(Default: 50)_
 
-### Base Price Display
-Markup-by-Attribute tracks the base price (before markups) for variable products. This information appears in two places:
+---
 
-**All Products Page**
-A "Base Price" column shows the base regular price (and sale price, if set) for each variable product.
-
-[TODO: screenshot - base-price-column.png]
-
-**Product General Tab**
-When editing a variable product, the General tab shows read-only Base Price fields. These display the base regular and sale prices that markups are calculated from.
-
-[TODO: screenshot - base-price-general-tab.png]
-
-_**NOTE:** Base prices are set when you use the bulk price actions on the Variations tab. The fields on the General tab are read-only._
-
-## Attribute-Level Settings ##
-
-These settings are found on the attribute edit page (**Products** → **Attributes** → click an attribute name), not the main settings page. They apply to all terms within that attribute.
-
-[TODO: screenshot - attribute-settings.png]
-
-### Do Not Overwrite Theme
-Some themes and plugins replace the standard options drop-down with enhanced selectors (like color swatches). If Markup-by-Attribute's dropdown modifications interfere with your theme's display, enable this option to prevent the plugin from modifying the dropdown.
-
-_When enabled, markup values won't appear in the dropdown selector. Consider using "Add Markup to Name" or "Add Markup to Description" instead._
-
-### Add Markup to Description
-When enabled, the markup value is added to each term's description field. This is useful when your theme or plugin displays term descriptions (for example, in a tooltip when hovering over color swatches).
-
-_This option modifies the actual term description, so it persists even if you deactivate the plugin._
+_For settings that apply to individual attributes (like "Do Not Overwrite Theme" and "Add Markup to Name"), see **[Per-Attribute Settings](Settings-(Per-Attribute))**._
