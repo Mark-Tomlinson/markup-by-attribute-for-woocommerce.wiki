@@ -1,12 +1,23 @@
-# Advanced usage for Markup-by-Attribute  
+# Advanced usage for Markup-by-Attribute
 
 Note: These instructions assume you have already read the [basic Usage](usage/) instructions, and are familiar with Markup-by-Attribute's features.
 
 ### Table of Contents
+* [Markup column on attribute terms](#markup-column-on-attribute-terms)
 * [Changing the style of the markup](#changing-the-style-of-the-markup)
-* [Putting the markup in the attribute name](#putting-the-markup-in-the-attribute-name)  
-  * [Tell Markup-by-Attribute to add the markup to the option name](#tell-markup-by-attribute-to-add-the-markup-to-the-option-name)  
+* [Putting the markup in the attribute name](#putting-the-markup-in-the-attribute-name)
+  * [Tell Markup-by-Attribute to add the markup to the option name](#tell-markup-by-attribute-to-add-the-markup-to-the-option-name)
   * [Updating the option names](#updating-the-option-names)
+
+## Markup column on attribute terms
+
+When viewing attribute terms (**Products** → **Attributes** → click an attribute name), Markup-by-Attribute adds a **Markup** column that displays the markup value for each term.
+
+[TODO: screenshot - markup-column.png]
+_(Click to enlarge, use [Back] to return)._
+
+The column is sortable—click the header to sort terms by their markup value. This makes it easy to see all terms that have markups assigned.
+
 ## Changing the style of the markup
 
 Because the markup description is bracketed in `<span>` tags, CSS can be used to modify its appearance on the product page. Simply modify the ID “#mbainfo”.

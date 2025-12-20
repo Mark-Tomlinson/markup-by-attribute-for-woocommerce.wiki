@@ -15,6 +15,7 @@ Markup by Attribute solves this problem by allowing you to add a markup (or mark
 * Uses familiar WooCommerce bulk edit actions `Set regular price` and `Set sale price`.
 * Puts the price increase (or decrease) in the options drop-down box alongside of the terms so customers can make informed decisions.
 * Writes a breakdown of the price modifications in the variation description so the itemization is visible to the customer.
+* Provides multiple ways to [reapply markups](Reapply-Markups) when you change markup values.
 
 ### Screenshots
 #### Markup by Attribute in action.
