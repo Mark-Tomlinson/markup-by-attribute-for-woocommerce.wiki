@@ -1,6 +1,3 @@
-- [Donate](Donate)
-  - [Hello](Donate#hello)
-    - [Help Me Continue Support](Donate#help-me-continue-support)
 - [Home](Home)
     - [Welcome to the Markup by Attribute for WooCommerce Wiki](Home#welcome-to-the-markup-by-attribute-for-woocommerce-wiki)
       - [Varying Prices on Product Variations is Tedious and Error-Prone](Home#varying-prices-on-product-variations-is-tedious-and-error-prone)
@@ -58,3 +55,6 @@
       - [2. Create Product Variations](Usage#2-create-product-variations)
       - [3. Set Variation Prices](Usage#3-set-variation-prices)
     - [When Markups Change](Usage#when-markups-change)
+## [Donate](Donate)
+  - [Hello](Donate#hello)
+    - [Help Me Continue Support](Donate#help-me-continue-support)
