@@ -1,9 +1,14 @@
+# Settings
+
 Markup-by-Attribute's settings can be found on the `WooCommerce` → `Settings` page, `Products` tab.
 ![MbA_Settings](images/settings-page.png)
 
-## Markup Display ##
+## Markup Display
+
 ### Option Drop-down Behavior
+
 Should Markup-by-Attribute add the markup to the options drop-down box, and should the currency symbol be displayed?
+
 * Do NOT show the markup in the options drop-down box.
 * Show the markup WITH the currency symbol in the options drop-down box.
 * Show the markup WITHOUT the currency symbol in the options drop-down box. _(Default)_
@@ -38,7 +43,9 @@ Or without the currency symbol.
 _Because the product options drop-down box is generated when the product page is loaded, changes to this setting take place immediately._
 
 ### Variation Description Behavior
+
 How should Markup-by-Attribute handle adding price markup information to the variation description?
+
 * Do not add pricing information to the description field.
 * Add pricing information to the end of the existing description. _(Default)_
 * Overwrite the variation description with price information.
@@ -66,7 +73,8 @@ And, if `Do not add pricing information` is selected, the description will remai
 
 _Since the variation description is changed when the regular price of a product is updated, this setting does not have effect until new regular prices are generated. Note that changing the sale price of a product will not update the description._
 
-### Hide Base Price ###
+### Hide Base Price
+
 Do NOT show the base price in the product description.
 
 With this option OFF (the default), the variation description will look similar to this in your shop.
@@ -86,8 +94,10 @@ With **Hide Base Price** set ON, the variation description will not include the 
 
 _This setting affects products individually and takes effect when you recalculate the regular price for the product. (Default: OFF)_
 
-## Markup Calculation ##
+## Markup Calculation
+
 ### Sale Price Markup
+
 Should Markup-by-Attribute calculate percentage markups on sale prices?
 
 When Markup-by-Attribute calculates a percentage markup for a product, it uses the regular price regardless of the sale price, if there is one. For instance, assume you have a product that you have priced at $44.95 USD and extra-small is marked down by 5%. The product is on sale for $39.95 USD. But, since 5% of $44.95 is $2.25, the final sale price will be $37.70 USD.
@@ -117,6 +127,7 @@ Note, also, this setting has no effect on fixed price markups. For instance, If 
 _This setting affects products individually and takes effect when you recalculate the sale price for the product. (Default: OFF)_
 
 ### Round Markup
+
 Some stores want prices with specific numbers below the decimal place (such as xx.00 or xx.95). Rounding percentage markups will keep the value below the decimal.
 
 Assume it is essential to you that all prices end in '95'. You have a product that you have priced at $44.95 USD and extra-small is marked down by 5%.  Since 5% of $44.95 is $2.25, the final price will be $42.70 USD and you will lose the '95' at the end.
@@ -135,7 +146,8 @@ With **Round Markup** set ON, $2.25 becomes $2.00.  When subtracted from $44.95,
 
 _This setting affects products individually and takes effect when you recalculate the sale price for the product. (Default: OFF)_
 
-## Other ##
+## Other
+
 ### Show Attributes on Product List
 Should Markup-by-Attribute include a column on the 'All Products' page to show all attributes associated with the products? When set on, you can filter by attribute, making it easier to find products that contain attributes you may have changed.
 
