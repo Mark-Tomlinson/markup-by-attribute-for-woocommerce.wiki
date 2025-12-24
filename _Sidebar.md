@@ -1,10 +1,13 @@
-# [Home](Home)
+<details open>
+<summary><strong>Home</strong></summary>
 
 - [Markup by Attribute](Home#markup-by-attribute)
   - [Faster and Easier](Home#faster-and-easier)
   - [Adds 'Markups' to Attribute Terms](Home#adds-markups-to-attribute-terms)
   - [Features](Home#features)
   - [Screenshots](Home#screenshots)
+
+</details>
 
 <details>
 <summary><strong>Installation</strong></summary>
@@ -47,3 +50,24 @@
   - [Help Me Continue Support](4.0_Donate#help-me-continue-support)
 
 </details>
+
+<script>
+(function() {
+  var path = window.location.pathname;
+  var details = document.querySelectorAll('details');
+
+  details.forEach(function(d) { d.removeAttribute('open'); });
+
+  if (path.includes('1.0_') || path.includes('1.1_')) {
+    details[1].setAttribute('open', '');
+  } else if (path.includes('2.0_') || path.includes('2.1_') || path.includes('2.2_') || path.includes('2.3_')) {
+    details[2].setAttribute('open', '');
+  } else if (path.includes('3.0_') || path.includes('3.1_')) {
+    details[3].setAttribute('open', '');
+  } else if (path.includes('4.0_')) {
+    details[4].setAttribute('open', '');
+  } else {
+    details[0].setAttribute('open', '');
+  }
+})();
+</script>
