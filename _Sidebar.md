@@ -66,3 +66,15 @@
 
 - [Hello](4.0_Donate#hello)
   - [Help Me Continue Support](4.0_Donate#help-me-continue-support)
+
+<details>
+  <summary>Click to expand/collapse content</summary>
+  <!-- This div will be the collapsible content -->
+  <div>
+    <p>
+      This content is hidden by default and will be shown when the summary is
+      clicked. You can place any HTML content here, including divs, paragraphs,
+      lists, etc.
+    </p>
+  </div>
+</details>
