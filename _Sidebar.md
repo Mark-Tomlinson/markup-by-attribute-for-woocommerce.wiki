@@ -10,7 +10,8 @@
 
 - [Installation](1.0_Installation#installation)
   - [Manual Installation](1.0_Installation#manual-installation)
-  - [Automated Installation](1.0_Installation#automated-installation)
+  - [Automated Installation (Recommended)](1.0_Installation#automated-installation-recommended)
+  - [Git Clone](1.0_Installation#git-clone)
 
 ## [Settings](2.0_Settings)
 
