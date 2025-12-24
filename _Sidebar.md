@@ -5,9 +5,6 @@
   - [Adds 'Markups' to Attribute Terms](Home#adds-markups-to-attribute-terms)
   - [Features](Home#features)
   - [Screenshots](Home#screenshots)
-    - [Markup by Attribute in action](Home#markup-by-attribute-in-action)
-    - [Can do Negative Markups](Home#can-do-negative-markups)
-    - [Sale Items](Home#sale-items)
 
 ## [Installation](1.0_Installation)
 

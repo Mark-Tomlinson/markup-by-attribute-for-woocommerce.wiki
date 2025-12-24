@@ -19,11 +19,11 @@ Markup by Attribute solves this problem by allowing you to add a markup (or mark
 
 ## Screenshots
 
-Here we've added $6.00 for the logo imprint and another 7.5% ($1.42) for the extra large size.
+Here we've added $6.00 for the logo imprint and another 7.5% ($1.42) for the extra large size. \
 ![Markup by Attribute in action.](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-4.png)
 
-Extra small, however, is $1.42 cheaper, so we set a markup of -7.5%.
+Extra small, however, is $1.42 cheaper, so we set a markup of -7.5%. \
 ![Markup by Attribute in action.](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-5.png)
 
-Sale items, of course, respect the markup.
+Sale items, of course, respect the markup. \
 ![Markup by Attribute in action.](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-6.png)
