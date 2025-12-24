@@ -32,4 +32,5 @@ Extra small, however, is $1.42 cheaper, so we set a markup of -7.5%.
 ### Sale Items
 
 Sale items, of course, respect the markup.
+
 ![Markup by Attribute in action.](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-6.png)
