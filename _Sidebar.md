@@ -1,5 +1,5 @@
 <details>
-<summary><strong>Home</strong></summary>
+<summary># Home</summary>
 
 - [Markup by Attribute](Home#markup-by-attribute)
   - [Faster and Easier](Home#faster-and-easier)
