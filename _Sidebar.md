@@ -1,13 +1,13 @@
 # [Home](Home)
 
-- [Welcome to the Markup by Attribute for WooCommerce Wiki](Home#welcome-to-the-markup-by-attribute-for-woocommerce-wiki)
-  - [Varying Prices on Product Variations is Tedious and Error-Prone](Home#varying-prices-on-product-variations-is-tedious-and-error-prone)
-  - [Markup by Attribute Adds ‘Markup’ to Attribute Terms](Home#markup-by-attribute-adds-markup-to-attribute-terms)
-  - [Markup by Attribute](Home#markup-by-attribute)
+- [Markup by Attribute](Home#markup-by-attribute)
+  - [Faster and Easier](Home#faster-and-easier)
+  - [Adds 'Markups' to Attribute Terms](Home#adds-markups-to-attribute-terms)
+  - [Features](Home#features)
   - [Screenshots](Home#screenshots)
     - [Markup by Attribute in action](Home#markup-by-attribute-in-action)
-    - [Markup by Attribute can do negative markups as well](Home#markup-by-attribute-can-do-negative-markups-as-well)
-    - [An example of Markup by Attribute with a Sale item](Home#an-example-of-markup-by-attribute-with-a-sale-item)
+    - [Can do Negative Markups](Home#can-do-negative-markups)
+    - [Sale Items](Home#sale-items)
 
 ## [Installation](1.0_Installation)
 
