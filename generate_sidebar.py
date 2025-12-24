@@ -178,8 +178,3 @@ def generate_sidebar():
 if __name__ == "__main__":
     sidebar_content = generate_sidebar()
     print(sidebar_content)
-
-    # Write to file
-    output_path = WIKI_DIR / "_Sidebar.md"
-    output_path.write_text(sidebar_content, encoding='utf-8')
-    print(f"\n--- Written to {output_path} ---")
