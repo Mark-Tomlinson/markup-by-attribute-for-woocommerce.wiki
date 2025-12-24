@@ -1,5 +1,5 @@
 <details>
-<summary><strong>Home</strong> <a href="Home">Go</a></summary>
+<summary><strong>Home</strong></summary>
 
 - [Markup by Attribute](Home#markup-by-attribute)
   - [Faster and Easier](Home#faster-and-easier)
@@ -10,7 +10,7 @@
 </details>
 
 <details>
-<summary><strong>Installation <a href="1.0_Installation">→</a></strong></summary>
+<summary><strong>Installation</strong></summary>
 
 - [Installation](1.0_Installation#installation)
   - [Manual Installation](1.0_Installation#manual-installation)
@@ -20,7 +20,7 @@
 </details>
 
 <details>
-<summary><strong>Usage <a href="2.0_Usage">→</a></strong></summary>
+<summary><strong>Usage</strong></summary>
 
 - [Using Markup by Attribute for WooCommerce](2.0_Usage#using-markup-by-attribute-for-woocommerce)
   - [Before You Begin](2.0_Usage#before-you-begin)
@@ -33,7 +33,7 @@
 </details>
 
 <details>
-<summary><strong>Settings <a href="3.0_Settings">→</a></strong></summary>
+<summary><strong>Settings</strong></summary>
 
 - [Settings](3.0_Settings#settings)
   - [Markup Display](3.0_Settings#markup-display)
@@ -44,7 +44,7 @@
 </details>
 
 <details>
-<summary><strong>Donate <a href="4.0_Donate">→</a></strong></summary>
+<summary><strong>Donate</strong></summary>
 
 - [Hello](4.0_Donate#hello)
   - [Help Me Continue Support](4.0_Donate#help-me-continue-support)
