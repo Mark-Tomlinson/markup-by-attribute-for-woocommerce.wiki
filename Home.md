@@ -1,14 +1,14 @@
-# Welcome to the Markup by Attribute for WooCommerce Wiki
+# Markup by Attribute
 
-## Varying Prices on Product Variations is Tedious and Error-Prone
+## Faster and Easier
 
-Want to add $5 to every blue product you sell? Maybe you sell jewelry with birthstones and some stones just cost more than others. If all “X-Large” products cost 7.5% more, you have to manually calculate and change every “X-Large” variation of every product.
+Varying prices on product variations is tedious and error-prone. Want to add $5 to every blue product you sell? Maybe you sell jewelry with birthstones and some stones just cost more than others. If all “X-Large” products cost 7.5% more, you have to manually calculate and change every “X-Large” variation of every product.
 
-## Markup by Attribute Adds ‘Markup’ to Attribute Terms
+## Adds 'Markups' to Attribute Terms
 
 Markup by Attribute solves this problem by allowing you to add a markup (or markdown) to global attribute terms. If the attribute is 'color', then Markup by Attribute allows you to add “+5" to Blue while leaving Green and Yellow alone. When you set regular and sale prices, every blue product will be $5.00 more.
 
-## Markup by Attribute
+## Features
 
 * Can create a fixed value markup (such as $5.00), or a percentage markup (such as 5%).
 * The markup value can be positive yielding an increase in price, or negative yielding a decrease in price.
@@ -23,10 +23,10 @@ Markup by Attribute solves this problem by allowing you to add a markup (or mark
 
 ![Markup by Attribute in action.](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-4.png)
 
-### Markup by Attribute can do negative markups as well
+### Can do Negative Markups
 
 ![Markup by Attribute in action.](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-5.png)
 
-### An example of Markup by Attribute with a Sale item
+### Sale Items
 
 ![Markup by Attribute in action.](https://ps.w.org/markup-by-attribute-for-woocommerce/assets/screenshot-6.png)
