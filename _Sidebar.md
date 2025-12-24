@@ -1,9 +1,5 @@
-<style>
-summary a { text-decoration: none; }
-</style>
-
 <details>
-<summary><strong>Home <a href="Home">→</a></strong></summary>
+<summary><strong>Home</strong> [Go](Home#markup-by-attribute)</summary>
 
 - [Markup by Attribute](Home#markup-by-attribute)
   - [Faster and Easier](Home#faster-and-easier)
