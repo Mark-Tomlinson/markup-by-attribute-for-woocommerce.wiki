@@ -13,8 +13,8 @@
 <summary><strong>Installation</strong></summary>
 
 - [Installation](1.0_Installation#installation)
-  - [Manual Installation](1.0_Installation#manual-installation)
   - [Automated Installation (Recommended)](1.0_Installation#automated-installation-recommended)
+  - [Manual Installation](1.0_Installation#manual-installation)
   - [Git Clone](1.0_Installation#git-clone)
 
 </details>
@@ -46,7 +46,8 @@
 <details>
 <summary><strong>Donate</strong></summary>
 
-- [Hello](4.0_Donate#hello)
+- [Your Donations are Appreciated](4.0_Donate#your-donations-are-appreciated)
+  - [Hello, I'm Mark](4.0_Donate#hello-im-mark)
   - [Help Me Continue Support](4.0_Donate#help-me-continue-support)
 
 </details>
