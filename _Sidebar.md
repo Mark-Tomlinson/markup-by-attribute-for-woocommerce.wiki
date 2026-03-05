@@ -1,5 +1,3 @@
-# Markup by Attribute for WooCommerce
-
 <details>
 <summary><strong>Home</strong></summary>
 
@@ -41,6 +39,7 @@
   - [Markup Display](3.0_Settings#markup-display)
   - [Markup Calculation](3.0_Settings#markup-calculation)
   - [Other](3.0_Settings#other)
+  - [Removed Settings](3.0_Settings#removed-settings)
 - [Settings - Per Attribute](3.1_Settings---Per-Attribute#per-attribute-settings)
 
 </details>
